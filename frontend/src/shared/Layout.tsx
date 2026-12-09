@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { api } from './api';
 import { Feedback } from './Feedback';
 import type { User } from './types';
 import { clearSession, readSession } from '../auth/session';
 
-/** Verify the current session before showing the first-slice customer state. */
+/** Verify identity and provide navigation and logout for every protected customer page. */
 export default function Layout() {
   const navigate = useNavigate();
   const [user, setUser] = useState<User | null>(null);
@@ -58,48 +58,33 @@ export default function Layout() {
           <span>Modern Digital Banking</span>
         </Link>
         <nav aria-label="Customer navigation">
-          <Link to="/" aria-current="page">Your session</Link>
+          <NavLink to="/" end>Accounts</NavLink>
           <button className="secondary" onClick={signOut} disabled={signingOut}>
             {signingOut ? 'Signing out…' : 'Sign out'}
           </button>
         </nav>
       </header>
       <main className="portal-main" id="main-content">
-        <p className="eyebrow">CUSTOMER PORTAL</p>
-        <h1>Your session</h1>
         {loading && <Feedback kind="loading">Verifying your session…</Feedback>}
         {error && <Feedback kind="error">{error}</Feedback>}
         {!loading && !user && (
           <button className="primary" onClick={() => setReload((value) => value + 1)}>Try again</button>
         )}
         {!loading && user && (
-          <section className="session-card" aria-label="Authenticated customer">
-            <div className="identity-row">
-              <span className="avatar" aria-hidden="true">
-                {user.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}
-              </span>
-              <div>
-                <span className="status-chip">Signed in</span>
-                <h2>Welcome, {user.name}</h2>
-                <p className="muted">Your identity has been verified by the banking service.</p>
+          <>
+            <section className="customer-welcome" aria-label="Authenticated customer">
+              <div className="identity-row">
+                <span className="avatar" aria-hidden="true">
+                  {user.name.split(' ').map((part) => part[0]).slice(0, 2).join('')}
+                </span>
+                <div>
+                  <h2>Welcome, {user.name}</h2>
+                  <p className="muted">{user.email}</p>
+                </div>
               </div>
-            </div>
-            <dl className="session-details">
-              <div>
-                <dt>Customer</dt>
-                <dd>{user.name}</dd>
-              </div>
-              <div>
-                <dt>Email address</dt>
-                <dd>{user.email}</dd>
-              </div>
-              <div>
-                <dt>Session expires</dt>
-                <dd>{new Date(readSession()?.expiresAt || '').toLocaleString()}</dd>
-              </div>
-            </dl>
-            <p className="session-note">This first release provides customer sign-in and session control. Sign out when you finish.</p>
-          </section>
+            </section>
+            <Outlet />
+          </>
         )}
       </main>
     </>

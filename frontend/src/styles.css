@@ -78,4 +78,42 @@ dd { margin: 0; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
   .identity-row h2 { font-size: 1.4rem; }
   .session-details > div { grid-template-columns: 1fr; gap: 4px; }
 }
+.customer-welcome { margin-bottom: 40px; }
+.customer-welcome h2 { font-size: 1.25rem; margin: 0; }
+.customer-welcome p { margin: 4px 0 0; overflow-wrap: anywhere; }
+.customer-welcome .avatar { width: 48px; height: 48px; border-radius: 16px; }
+.page-heading { display: flex; justify-content: space-between; align-items: center; gap: 24px; margin-bottom: 32px; }
+.page-heading h1 { margin-bottom: 12px; }
+.action-link { white-space: nowrap; padding: 12px 18px; border: 1px solid var(--border); border-radius: var(--radius-control); background: var(--surface); text-decoration: none; font-weight: 600; }
+.action-link:hover { background: var(--secondary); }
+.balance-summary { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 32px 40px; background: var(--primary); color: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow); margin-bottom: 32px; }
+.balance-summary p { margin: 0; }
+.balance-summary .total-amount { font-family: 'Manrope', sans-serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 600; letter-spacing: -.03em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.balance-summary span { font-size: .875rem; }
+.account-count { display: flex; flex-direction: column; text-align: right; }
+.account-count strong { font-size: 2rem; font-variant-numeric: tabular-nums; }
+.accounts-columns { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.accounts-columns h2 { font-size: 1.4rem; }
+.account-list { list-style: none; padding: 0; margin: 20px 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); overflow: hidden; }
+.account-list li + li { border-top: 1px solid var(--border); }
+.account-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px; text-decoration: none; min-height: 96px; }
+.account-row:hover { background: var(--surface-raised); }
+.account-row > div { min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.account-row strong { overflow-wrap: anywhere; }
+.account-row .muted { font-size: .8125rem; }
+.account-row-balance { align-items: flex-end; text-align: right; font-variant-numeric: tabular-nums; }
+.create-account-panel, .empty-panel, .detail-panel { padding: 28px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); }
+.create-account-panel { scroll-margin-top: 24px; box-shadow: var(--shadow); }
+.create-account-panel .feedback { margin-top: 16px; }
+.creation-result { margin-top: 20px; }
+.creation-result a { display: inline-block; margin-top: 12px; }
+.activity-panel { margin-top: 32px; border-top: 1px solid var(--border); padding-top: 12px; }
+select[aria-invalid='true'] { border-color: var(--error); }
+@media (max-width: 800px) {
+  .accounts-columns { grid-template-columns: 1fr; }
+  .page-heading { align-items: flex-start; flex-direction: column; }
+  .balance-summary { padding: 24px; }
+  .account-row { padding: 16px; gap: 12px; }
+  .customer-welcome { margin-bottom: 28px; }
+}
 @media (prefers-reduced-motion: reduce) { button { transition: none; } }

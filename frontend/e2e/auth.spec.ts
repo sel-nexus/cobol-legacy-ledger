@@ -10,7 +10,8 @@ test('unsigned entry redirects, real sign-in survives reload, and sign-out revok
   expect(await me.json()).toEqual(issued.user);
   await page.reload();
   await expect(page.getByRole('heading', { name: `Welcome, ${issued.user.name}` })).toBeVisible();
-  await page.getByRole('link', { name: 'Your session', exact: true }).click();
+  await page.getByRole('link', { name: /^Accounts$/ }).click();
+  await expect(page.getByRole('heading', { name: /^Your accounts$/ })).toBeVisible();
   const logoutPromise = page.waitForResponse((response) =>
     response.url().endsWith('/api/v1/auth/logout') && response.request().method() === 'POST');
   await page.getByRole('button', { name: 'Sign out', exact: true }).click();

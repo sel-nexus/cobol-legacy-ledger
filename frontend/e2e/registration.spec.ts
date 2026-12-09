@@ -44,8 +44,11 @@ test('registers from login and restores the functional customer portal', async (
   expect(issued.user).toEqual(created);
   await expect(page.getByRole('heading', { name: `Welcome, ${created.name}` })).toBeVisible();
   await expect(page.getByText(created.email, { exact: true })).toBeVisible();
-  // Accounts do not exist yet; parent adjusts to the empty-account state after that slice lands.
-  await expect(page.getByRole('heading', { name: 'Your session' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^Your accounts$/ })).toBeVisible();
+  await expect(page.getByRole('heading', { name: /^No accounts yet$/ })).toBeVisible();
+  const dashboard = await request.get('/api/v1/dashboard', { headers: { Authorization: `Bearer ${issued.token}` } });
+  expect(dashboard.status()).toBe(200);
+  expect(await dashboard.json()).toEqual({ totalBalance: '0.00', accountCount: 0, accounts: [], recentActivity: [] });
   const identity = page.waitForResponse((result) => result.url().endsWith('/api/v1/auth/me'));
   await page.reload();
   const me = await identity;
