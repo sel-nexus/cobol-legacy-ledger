@@ -46,6 +46,14 @@ public class AuthRepository {
                 """, Timestamp.from(now), hash, Timestamp.from(now)) == 1;
     }
 
+    /** Insert a signup once; the unique email index arbitrates concurrent registrations. */
+    public boolean registerUser(UUID id, String name, String email, String passwordHash) {
+        return jdbc.update("""
+                INSERT INTO users(id,name,email,password_hash) VALUES (?,?,?,?)
+                ON CONFLICT (lower(email)) DO NOTHING
+                """, id, name, email, passwordHash) == 1;
+    }
+
     /** Seed an absent identity without resetting its password or customer changes. */
     public void seedUser(UUID id, String name, String email, String passwordHash) {
         jdbc.update("""

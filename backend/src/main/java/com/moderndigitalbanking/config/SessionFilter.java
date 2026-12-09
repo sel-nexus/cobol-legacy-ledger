@@ -24,7 +24,8 @@ public class SessionFilter extends OncePerRequestFilter {
     public SessionFilter(AuthService service, ObjectMapper mapper) { this.service = service; this.mapper = mapper; }
     /** Permit only the exact public method/path pairs and CORS preflight. */
     @Override protected boolean shouldNotFilter(HttpServletRequest request) {
-        return (request.getMethod().equals("POST") && request.getServletPath().equals("/api/v1/auth/login"))
+        return (request.getMethod().equals("POST") && (request.getServletPath().equals("/api/v1/auth/login")
+                || request.getServletPath().equals("/api/v1/auth/register")))
                 || (request.getMethod().equals("GET") && request.getServletPath().equals("/api/health"))
                 || request.getMethod().equals("OPTIONS");
     }

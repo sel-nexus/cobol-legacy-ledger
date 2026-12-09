@@ -1,5 +1,6 @@
 import { BrowserRouter, Link, Navigate, Route, Routes } from 'react-router-dom';
 import LoginPage from './auth/LoginPage';
+import RegisterPage from './auth/RegisterPage';
 import { readSession } from './auth/session';
 import Layout from './shared/Layout';
 
@@ -26,6 +27,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegisterPage />} />
         <Route path="/" element={<ProtectedHome />} />
         <Route path="*" element={readSession() ? <NotFound /> : <Navigate to="/login" replace />} />
       </Routes>

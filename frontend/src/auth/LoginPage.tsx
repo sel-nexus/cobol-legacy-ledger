@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import type { FormEvent } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { api, ApiError } from '../shared/api';
 import { Feedback } from '../shared/Feedback';
 import type { AuthResponse } from '../shared/types';
@@ -104,6 +104,7 @@ export default function LoginPage() {
           {loading && <Feedback kind="loading">Checking your credentials…</Feedback>}
         </form>
         <p className="session-note">Sessions expire automatically. Signing out revokes access immediately.</p>
+        <p className="session-note">New customer? <Link to="/register">Create your profile</Link></p>
       </section>
     </main>
   );
