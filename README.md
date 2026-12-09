@@ -11,7 +11,7 @@ export DB_PASSWORD=local-example-change-me # demonstration only; replace for dep
  docker compose up --build -d
 ```
 
-Open http://localhost:3000. Health: `/api/health`. Modern services are `frontend`, `backend`, and `db`; PostgreSQL uses the persistent `banking-data` volume. Restart with `docker compose restart backend`; do not use `down --volumes` unless deliberately deleting all demo/customer data. The optional original application is `docker compose --profile legacy up app` (port 8000).
+Open http://localhost:3000. Health: `/api/health`. Modern services are `frontend`, `backend`, and `db`; PostgreSQL uses the persistent `banking-data` volume. Restart with `docker compose restart backend`; do not use `down --volumes` unless deliberately deleting all demo/customer data. The legacy root Dockerfile and Compose profile were removed for the modern deployment; historical sources remain available.
 
 ### Demo customers
 

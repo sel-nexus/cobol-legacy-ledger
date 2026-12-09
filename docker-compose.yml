@@ -1,4 +1,4 @@
-# Modern customer portal by default; legacy runtime: docker compose --profile legacy up app
+# Modern customer portal runtime
 services:
   db:
     image: postgres:16-alpine
@@ -51,16 +51,5 @@ services:
       timeout: 5s
       retries: 5
     restart: unless-stopped
-  app:
-    profiles: ["legacy"]
-    build: .
-    ports:
-      - "8000:8000"
-    volumes:
-      - cobol-data:/app/COBOL-BANKING/data
-    environment:
-      - PYTHONUNBUFFERED=1
-    restart: unless-stopped
 volumes:
-  cobol-data:
   banking-data:
