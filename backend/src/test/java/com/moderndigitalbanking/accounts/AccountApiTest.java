@@ -60,6 +60,44 @@ class AccountApiTest extends ApiTestSupport {
         assertThat(jdbc.queryForObject("SELECT count(*) FROM accounts", Integer.class)).isZero();
     }
 
+    @Test void rejectsIndependentlyMissingAndBlankFieldsWithoutChangingAccountCount() throws Exception {
+        String bearer = "Bearer " + loginToken();
+        int count = jdbc.queryForObject("SELECT count(*) FROM accounts", Integer.class);
+        for (var invalid : Map.of(
+                "{\"type\":\"CHECKING\"}", "name",
+                "{\"name\":\"Valid\"}", "type",
+                "{\"name\":\"Valid\",\"type\":\"\"}", "type",
+                "{\"name\":\"Valid\",\"type\":\"   \"}", "type").entrySet()) {
+            var result = request("POST", "/api/v1/accounts", invalid.getKey(), bearer);
+            assertThat(result.statusCode()).as(invalid.getKey()).isEqualTo(400);
+            var error = json(result);
+            assertThat(error.get("code").asText()).isEqualTo("VALIDATION_ERROR");
+            assertThat(error.get("message").asText()).isEqualTo("Check the highlighted fields.");
+            assertThat(error.get("errors").isObject()).isTrue();
+            assertThat(error.get("errors").size()).isEqualTo(1);
+            assertThat(error.get("errors").path(invalid.getValue()).asText()).isNotBlank();
+            assertThat(error.size()).isEqualTo(3);
+            assertThat(jdbc.queryForObject("SELECT count(*) FROM accounts", Integer.class))
+                    .as(invalid.getKey()).isEqualTo(count);
+        }
+    }
+
+    @Test void rejectsObjectArrayAndBooleanFieldsWithoutChangingAccountCount() throws Exception {
+        String bearer = "Bearer " + loginToken();
+        int count = jdbc.queryForObject("SELECT count(*) FROM accounts", Integer.class);
+        for (String value : List.of("{}", "[]", "true", "false")) {
+            for (String body : List.of("{\"name\":" + value + ",\"type\":\"CHECKING\"}",
+                    "{\"name\":\"Valid\",\"type\":" + value + "}")) {
+                var result = request("POST", "/api/v1/accounts", body, bearer);
+                assertThat(result.statusCode()).as(body).isEqualTo(400);
+                assertThat(json(result)).as(body).isEqualTo(mapper.readTree(
+                        "{\"code\":\"BAD_REQUEST\",\"message\":\"Send a valid JSON request.\",\"errors\":{}}"));
+                assertThat(jdbc.queryForObject("SELECT count(*) FROM accounts", Integer.class))
+                        .as(body).isEqualTo(count);
+            }
+        }
+    }
+
     @Test void hidesForeignAndMissingDetailsAndIsolatesListsAndTotals() throws Exception {
         String bearer = "Bearer " + loginToken();
         UUID other = UUID.randomUUID();

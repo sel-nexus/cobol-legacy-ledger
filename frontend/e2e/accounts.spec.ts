@@ -1,6 +1,7 @@
 import { randomUUID } from 'node:crypto';
 import { test, expect, signIn } from './fixtures';
 import type { Account, Dashboard, AuthResponse } from '../src/shared/types';
+import { money } from '../src/accounts/AccountsPage';
 
 /** Create and inspect accounts through real servers; the configured desktop/mobile projects run this journey. */
 test('signup opens an empty dashboard, creates savings and persists details after refresh', async ({ page, request }) => {
@@ -40,7 +41,9 @@ test('signup opens an empty dashboard, creates savings and persists details afte
   const dashboard = await request.get('/api/v1/dashboard', { headers: { Authorization: `Bearer ${issued.token}` } });
   expect(dashboard.status()).toBe(200);
   expect(await dashboard.json()).toEqual({ totalBalance: '0.00', accountCount: 1, accounts: [account], recentActivity: [] });
-  await expect(page.getByRole('link', { name: new RegExp(account.name) })).toBeVisible();
+  await expect(page.getByRole('region', { name: 'Account overview', exact: true }).getByRole('link', {
+    name: `${account.name} Savings · •••• ${account.id.slice(-4)} ${money(account.balance)} ${account.status}`, exact: true,
+  })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
 
@@ -54,13 +57,76 @@ test('demo login renders response-derived persisted accounts and protected detai
   expect(dashboard.accountCount).toBe(dashboard.accounts.length);
   expect(dashboard.accounts.length).toBeGreaterThan(0);
   const account = dashboard.accounts[0];
-  await page.getByRole('link', { name: new RegExp(account.name) }).click();
+  const accountLink = page.getByRole('region', { name: 'Account overview', exact: true }).getByRole('link', {
+    name: `${account.name} ${account.type === 'CHECKING' ? 'Checking' : 'Savings'} · •••• ${account.id.slice(-4)} ${money(account.balance)} ${account.status}`, exact: true,
+  });
+  await expect(accountLink).toHaveCount(1);
+  await expect(accountLink).toHaveAccessibleName(`${account.name} ${account.type === 'CHECKING' ? 'Checking' : 'Savings'} · •••• ${account.id.slice(-4)} ${money(account.balance)} ${account.status}`);
+  await accountLink.click();
   await expect(page.getByRole('heading', { name: account.name })).toBeVisible();
   await expect(page.getByText(`•••• ${account.id.slice(-4)}`, { exact: true })).toBeVisible();
   const detail = await request.get(`/api/v1/accounts/${account.id}`, { headers: { Authorization: `Bearer ${issued.token}` } });
   expect(detail.status()).toBe(200);
   expect(await detail.json()).toEqual(account);
   await page.getByRole('button', { name: /^Sign out$/ }).click();
-  await page.goto(`/accounts/${account.id}`);
   await expect(page).toHaveURL(/\/login$/);
 });
+
+test('unsigned direct protected account entry redirects to sign-in', async ({ page }) => {
+  // A fresh context enters the protected route first; no preceding login/logout journey.
+  await page.goto('/accounts/1');
+  await expect(page).toHaveURL(/\/login$/);
+  await expect(page.getByRole('heading', { name: 'Sign in to your portal', exact: true })).toBeVisible();
+  expect(await page.evaluate(() => sessionStorage.getItem('modern-banking.session'))).toBeNull();
+  await expect(page.getByRole('region', { name: 'Account balance', exact: true })).toHaveCount(0);
+});
+
+for (const entry of [
+  { from: 'dashboard', action: 'withdraw', label: 'Withdraw' },
+  { from: 'detail', action: 'deposit', label: 'Deposit' },
+  { from: 'detail', action: 'transfer', label: 'Transfer' },
+] as const) {
+  test(`${entry.from} ${entry.label} link presets movement using real owned account content`, async ({ page }) => {
+    await page.goto('/login');
+    const dashboardResponse = page.waitForResponse(response => new URL(response.url()).pathname === '/api/v1/dashboard');
+    await signIn(page);
+    const response = await dashboardResponse;
+    expect(response.status()).toBe(200);
+    const dashboard = await response.json() as Dashboard;
+    const active = dashboard.accounts.filter(account => account.status === 'ACTIVE');
+    expect(active.length).toBeGreaterThan(1);
+    const account = active[0];
+    if (entry.from === 'detail') {
+      const detailResponse = page.waitForResponse(result => new URL(result.url()).pathname === `/api/v1/accounts/${account.id}`);
+      const accountName = `${account.name} ${account.type === 'CHECKING' ? 'Checking' : 'Savings'} · •••• ${account.id.slice(-4)} ${money(account.balance)} ${account.status}`;
+      await page.getByRole('region', { name: 'Account overview', exact: true })
+        .getByRole('link', { name: accountName, exact: true }).click();
+      const detail = await detailResponse;
+      expect(detail.status()).toBe(200);
+      expect(await detail.json()).toEqual(account);
+      await expect(page.getByRole('region', { name: 'Account balance', exact: true })).toContainText(money(account.balance));
+    }
+    const collectionResponse = page.waitForResponse(result => new URL(result.url()).pathname === '/api/v1/accounts'
+      && result.request().method() === 'GET');
+    await page.getByRole('navigation', { name: entry.from === 'detail' ? 'Account actions' : account.name + ' actions', exact: true })
+      .getByRole('link', { name: entry.label, exact: true }).click();
+    const collection = await collectionResponse;
+    expect(collection.status()).toBe(200);
+    const owned = await collection.json() as { items: Account[] };
+    const source = owned.items.find(item => item.id === account.id);
+    expect(source).toBeDefined();
+    await expect(page).toHaveURL(new RegExp(`/movement\\?accountId=${account.id}&action=${entry.action}$`));
+    const details = page.getByRole('region', { name: 'Movement details', exact: true });
+    await expect(details.getByLabel('Action', { exact: true })).toHaveValue(entry.action);
+    const selection = details.getByLabel(entry.action === 'transfer' ? 'Source account' : 'Account', { exact: true });
+    await expect(selection).toHaveValue(account.id);
+    await expect(selection.locator('option:checked')).toHaveText(`${source!.name} · •••• ${source!.id.slice(-4)} · ${money(source!.balance)} · ${source!.status}`);
+    if (entry.action === 'transfer') {
+      const target = owned.items.find(item => item.id !== account.id && item.status === 'ACTIVE');
+      expect(target).toBeDefined();
+      await expect(details.getByLabel('Target account', { exact: true }).getByRole('option', {
+        name: `${target!.name} · •••• ${target!.id.slice(-4)} · ${money(target!.balance)}`, exact: true,
+      })).toBeEnabled();
+    }
+  });
+}

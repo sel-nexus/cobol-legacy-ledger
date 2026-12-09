@@ -66,7 +66,14 @@ export default function HistoryPage() {
         </div>
         <div>
           <label htmlFor="history-search">Description or reference</label>
-          <input id="history-search" type="search" maxLength={100} value={filters.q} onChange={e => setFilters({ ...filters, q: e.target.value })} aria-describedby="history-search-hint" />
+          <input
+            id="history-search"
+            type="search"
+            maxLength={100}
+            value={filters.q}
+            onChange={e => setFilters({ ...filters, q: e.target.value })}
+            aria-describedby="history-search-hint"
+          />
           <span id="history-search-hint" className="field-hint">Up to 100 characters; % and _ are literal text.</span>
         </div>
         <div>
@@ -85,7 +92,14 @@ export default function HistoryPage() {
         </div>
         <div>
           <label htmlFor="history-to">To date (UTC)</label>
-          <input id="history-to" type="date" value={filters.to} onChange={e => setFilters({ ...filters, to: e.target.value })} aria-invalid={Boolean(fieldError)} aria-describedby={fieldError ? 'history-date-error' : undefined} />
+          <input
+            id="history-to"
+            type="date"
+            value={filters.to}
+            onChange={e => setFilters({ ...filters, to: e.target.value })}
+            aria-invalid={Boolean(fieldError)}
+            aria-describedby={fieldError ? 'history-date-error' : undefined}
+          />
           {fieldError && <p className="field-error" id="history-date-error" role="alert">{fieldError}</p>}
         </div>
         <div>
@@ -96,7 +110,13 @@ export default function HistoryPage() {
         </div>
         <div className="history-filter-actions">
           <button className="primary" disabled={loading}>Apply filters</button>
-          <button type="button" className="secondary" onClick={() => { setFilters(readFilters(new URLSearchParams())); setFieldError(''); setParams({}); }}>Clear filters</button>
+          <button
+            type="button"
+            className="secondary"
+            onClick={() => { setFilters(readFilters(new URLSearchParams())); setFieldError(''); setParams({}); }}
+          >
+            Clear filters
+          </button>
         </div>
       </form>
       {loading && <Feedback kind="loading">Loading history…</Feedback>}
@@ -133,7 +153,9 @@ export default function HistoryPage() {
                         <time dateTime={item.createdAt}>{new Date(item.createdAt).toLocaleString(undefined, { timeZone: 'UTC' })}</time>
                       </td>
                       <td>
-                        <Link to={'/accounts/' + encodeURIComponent(item.accountId)}>{accounts.find(account => account.id === item.accountId)?.name || 'Account'} · •••• {item.accountId.slice(-4)}</Link>
+                        <Link to={'/accounts/' + encodeURIComponent(item.accountId)}>
+                          {accounts.find(account => account.id === item.accountId)?.name || 'Account'} · •••• {item.accountId.slice(-4)}
+                        </Link>
                         <span className="ledger-type">{item.type.replaceAll('_', ' ').toLowerCase()}</span>
                         <span>{item.description || 'No description'}</span>
                         <small className="muted ledger-reference">Reference: {item.reference}</small>

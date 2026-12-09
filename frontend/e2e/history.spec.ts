@@ -1,6 +1,6 @@
 import { randomUUID } from 'node:crypto';
 import { test, expect } from './fixtures';
-import type { Account, AuthResponse, HistoryResponse, MovementResponse } from '../src/shared/types';
+import type { Account, AuthResponse, Dashboard, HistoryResponse, MovementResponse } from '../src/shared/types';
 import { money } from '../src/accounts/AccountsPage';
 
 /** Verify history from customer navigation using real persisted movements and no route mocks. */
@@ -40,8 +40,35 @@ test('searches filters pages and refreshes persisted history after login and mov
     const result = await request.post('/api/v1/accounts/' + account.id + '/deposit', { headers, data: { amount: '1.01', description: 'History top up ' + index } });
     expect(result.status()).toBe(201);
   }
+  const dashboardPromise = page.waitForResponse(response => new URL(response.url()).pathname === '/api/v1/dashboard');
   await page.getByRole('link', { name: /^All accounts$/ }).click();
-  await expect(page.getByRole('region', { name: /^Recent activity$/ })).toContainText('History top up');
+  const dashboardResponse = await dashboardPromise;
+  expect(dashboardResponse.status()).toBe(200);
+  const dashboard = await dashboardResponse.json() as Dashboard;
+  expect(dashboard.recentActivity.length).toBeGreaterThan(0);
+  const recent = dashboard.recentActivity[0];
+  expect(recent.accountId).toBe(account.id);
+  const activity = page.getByRole('region', { name: 'Recent activity', exact: true });
+  const activityRow = activity.getByRole('listitem').filter({ hasText: recent.description });
+  await expect(activityRow).toHaveCount(1);
+  await expect(activityRow).toContainText(money(recent.amount));
+  const recentHistoryPromise = page.waitForResponse(response => new URL(response.url()).pathname === '/api/v1/history'
+    && new URL(response.url()).searchParams.get('accountId') === recent.accountId);
+  await activityRow.getByRole('link', { name: `${account.name} · •••• ${account.id.slice(-4)}`, exact: true }).click();
+  const recentHistoryResponse = await recentHistoryPromise;
+  expect(recentHistoryResponse.status()).toBe(200);
+  const recentHistory = await recentHistoryResponse.json() as HistoryResponse;
+  expect(recentHistory.total).toBe(6);
+  expect(recentHistory.items.every(item => item.accountId === account.id)).toBe(true);
+  expect(recentHistory.items.find(item => item.reference === recent.reference)).toMatchObject({ ...recent });
+  await expect(page).toHaveURL(new RegExp(`/history\\?accountId=${account.id}$`));
+  await expect(page.getByLabel('Account', { exact: true })).toHaveValue(account.id);
+  const linkedRow = page.getByRole('region', { name: 'Movement ledger', exact: true }).getByRole('row')
+    .filter({ hasText: `Reference: ${recent.reference}` });
+  await expect(linkedRow).toHaveCount(1);
+  await expect(linkedRow).toContainText(recent.description);
+  await expect(linkedRow).toContainText(money(recent.amount));
+  await expect(linkedRow).toContainText(money(recent.balanceAfter));
   const historyPromise = page.waitForResponse(response => new URL(response.url()).pathname === '/api/v1/history');
   await page.getByRole('navigation', { name: /^Customer navigation$/ }).getByRole('link', { name: /^History$/ }).click();
   const initialResponse = await historyPromise;

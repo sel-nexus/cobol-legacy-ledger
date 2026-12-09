@@ -129,11 +129,17 @@ export default function AccountsPage() {
                     {dashboard.recentActivity.map((item, index) => (
                       <li key={item.reference + item.accountId + index}>
                         <div>
-                          <Link to={'/history?accountId=' + encodeURIComponent(item.accountId)}>{dashboard.accounts.find(account => account.id === item.accountId)?.name || 'Account'} · •••• {item.accountId.slice(-4)}</Link>
+                          <Link to={'/history?accountId=' + encodeURIComponent(item.accountId)}>
+                            {dashboard.accounts.find(account => account.id === item.accountId)?.name || 'Account'} · •••• {item.accountId.slice(-4)}
+                          </Link>
                           <strong>{item.description || item.type.replaceAll('_', ' ').toLowerCase()}</strong>
-                          <span className="muted">{item.type.replaceAll('_', ' ').toLowerCase()} · {new Date(item.createdAt).toLocaleDateString(undefined, { timeZone: 'UTC' })}</span>
+                          <span className="muted">
+                            {item.type.replaceAll('_', ' ').toLowerCase()} · {new Date(item.createdAt).toLocaleDateString(undefined, { timeZone: 'UTC' })}
+                          </span>
                         </div>
-                        <strong className="ledger-money">{item.type === 'DEPOSIT' || item.type === 'TRANSFER_IN' ? '+' : '−'}{money(item.amount)}</strong>
+                        <strong className="ledger-money">
+                          {item.type === 'DEPOSIT' || item.type === 'TRANSFER_IN' ? '+' : '−'}{money(item.amount)}
+                        </strong>
                       </li>
                     ))}
                   </ul>

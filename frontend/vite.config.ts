@@ -7,6 +7,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '');
   return {
     plugins: [react()],
+    build: { assetsInlineLimit: 0 },
     server: {
       port: Number(env.VITE_DEV_PORT || 5173),
       strictPort: true,

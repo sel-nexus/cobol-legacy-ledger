@@ -4,7 +4,7 @@ import type { Account, AuthResponse, MovementResponse, TransferResponse } from '
 import { money } from '../src/accounts/AccountsPage';
 
 /** Exercise real signup, account creation and every movement through customer navigation. */
-test('deposits withdraws rejects NSF and transfers with response-derived persisted balances', async ({ page, request }) => {
+test('deposits withdraws rejects NSF and transfers with response-derived persisted balances', async ({ page, request, assertExpectedHttpError }) => {
   const email = 'movement-' + randomUUID() + '@example.com';
   const password = 'Movement-customer-2026';
   const signup = await request.post('/api/v1/auth/register', { data: { name: 'Jamie Reed', email, password } });
@@ -61,8 +61,12 @@ test('deposits withdraws rejects NSF and transfers with response-derived persist
   await page.getByRole('button', { name: /^Confirm movement$/ }).click();
   const rejected = await rejection;
   expect(rejected.status()).toBe(409);
-  expect((await rejected.json()).code).toBe('INSUFFICIENT_FUNDS');
-  await expect(page.getByRole('alert')).toContainText('insufficient funds');
+  const failure = await rejected.json();
+  expect(failure.code).toBe('INSUFFICIENT_FUNDS');
+  expect(failure.message).toContain('insufficient funds');
+  await expect(page.getByRole('alert')).toHaveText(failure.message + ' No movement was completed.');
+  await expect(page.getByRole('region', { name: 'Movement confirmation', exact: true })).toHaveCount(0);
+  assertExpectedHttpError(rejected, '/api/v1/accounts/' + source.id + '/withdraw', 409);
   const headers = { Authorization: 'Bearer ' + issued.token };
   const unchanged = await request.get('/api/v1/accounts/' + source.id, { headers });
   expect(unchanged.status()).toBe(200);
