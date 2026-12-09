@@ -117,3 +117,17 @@ select[aria-invalid='true'] { border-color: var(--error); }
   .customer-welcome { margin-bottom: 28px; }
 }
 @media (prefers-reduced-motion: reduce) { button { transition: none; } }
+
+.movement-columns { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.movement-form { box-shadow: var(--shadow); }
+.movement-form label:first-child { margin-top: 0; }
+.movement-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.movement-note { background: var(--surface-raised); }
+.movement-note h2 { font-size: 1.4rem; }
+.movement-page > section { margin-bottom: 28px; }
+.movement-page > section button { margin: 16px; }
+.account-movement-links { display: flex; flex-wrap: wrap; gap: 20px; padding: 0 20px 16px; font-size: .875rem; }
+@media (max-width: 800px) {
+  .movement-columns { grid-template-columns: 1fr; }
+  .portal-header nav { flex-wrap: wrap; gap: 16px; }
+}

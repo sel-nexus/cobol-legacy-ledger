@@ -1,8 +1,6 @@
 package com.moderndigitalbanking.accounts;
 
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.boot.context.event.ApplicationReadyEvent;
-import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -17,7 +15,6 @@ public class DemoAccounts {
         this.enabled = enabled;
     }
     /** Insert real zero-balance accounts once; failure propagates and stops startup. */
-    @EventListener(ApplicationReadyEvent.class)
     @Transactional
     public void seed() {
         if (!enabled) return;

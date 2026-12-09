@@ -51,6 +51,13 @@ export default function AccountDetailPage() {
             </div>
             <span className="status-chip">{account.status}</span>
           </section>
+          {account.status === 'ACTIVE' && (
+            <nav className="movement-actions" aria-label="Account actions">
+              <Link className="action-link" to={'/movement?accountId=' + account.id + '&action=deposit'}>Deposit</Link>
+              <Link className="action-link" to={'/movement?accountId=' + account.id + '&action=withdraw'}>Withdraw</Link>
+              <Link className="action-link" to={'/movement?accountId=' + account.id + '&action=transfer'}>Transfer</Link>
+            </nav>
+          )}
           <dl className="session-details detail-panel">
             <div>
               <dt>Account number</dt>

@@ -59,6 +59,7 @@ export default function Layout() {
         </Link>
         <nav aria-label="Customer navigation">
           <NavLink to="/" end>Accounts</NavLink>
+          <NavLink to="/movement">Move money</NavLink>
           <button className="secondary" onClick={signOut} disabled={signingOut}>
             {signingOut ? 'Signing out…' : 'Sign out'}
           </button>

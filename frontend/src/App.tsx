@@ -5,6 +5,7 @@ import { readSession } from './auth/session';
 import Layout from './shared/Layout';
 import AccountsPage from './accounts/AccountsPage';
 import AccountDetailPage from './accounts/AccountDetailPage';
+import MovementPage from './movement/MovementPage';
 
 /** Reject unsigned entry before mounting a protected page. */
 function ProtectedHome() {
@@ -33,6 +34,7 @@ export default function App() {
         <Route element={<ProtectedHome />}>
           <Route path="/" element={<AccountsPage />} />
           <Route path="/accounts/:id" element={<AccountDetailPage />} />
+          <Route path="/movement" element={<MovementPage />} />
         </Route>
         <Route path="*" element={readSession() ? <NotFound /> : <Navigate to="/login" replace />} />
       </Routes>

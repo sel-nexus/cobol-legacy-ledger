@@ -31,3 +31,16 @@ export interface Dashboard {
 }
 /** Describe field-addressable API errors without internal persistence details. */
 export interface ErrorResponse { code: string; message: string; errors: Record<string, string> }
+
+/** Describe an authoritative successful deposit or withdrawal. */
+export interface MovementResponse {
+  id: string;
+  type: 'DEPOSIT' | 'WITHDRAWAL';
+  amount: string;
+  accountId: string;
+  balanceAfter: string;
+  createdAt: string;
+  description: string;
+}
+/** Describe both committed balances from one atomic transfer. */
+export interface TransferResponse { reference: string; sourceBalance: string; targetBalance: string }

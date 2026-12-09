@@ -108,6 +108,13 @@ export default function AccountsPage() {
                           <span className="status-chip">{account.status}</span>
                         </div>
                       </Link>
+                      {account.status === 'ACTIVE' && (
+                        <nav className="account-movement-links" aria-label={account.name + ' actions'}>
+                          <Link to={'/movement?accountId=' + account.id + '&action=deposit'}>Deposit</Link>
+                          <Link to={'/movement?accountId=' + account.id + '&action=withdraw'}>Withdraw</Link>
+                          <Link to={'/movement?accountId=' + account.id + '&action=transfer'}>Transfer</Link>
+                        </nav>
+                      )}
                     </li>
                   ))}
                 </ul>
