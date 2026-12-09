@@ -131,3 +131,24 @@ select[aria-invalid='true'] { border-color: var(--error); }
   .movement-columns { grid-template-columns: 1fr; }
   .portal-header nav { flex-wrap: wrap; gap: 16px; }
 }
+
+/* Ledger controls share the portal's forest tokens and contain overflow locally. */
+.history-filters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; padding: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-card); margin-bottom: 24px; }
+.history-filters label { margin-top: 0; }
+.history-filter-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 12px; }
+.history-table-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius-card); background: var(--surface); }
+.history-table { border-collapse: collapse; width: 100%; min-width: 680px; }
+.history-table caption { text-align: left; padding: 16px 20px; color: var(--foreground-muted); }
+.history-table th { text-align: left; background: var(--surface-raised); font-size: .8125rem; }
+.history-table th, .history-table td { padding: 16px 20px; border-top: 1px solid var(--border); vertical-align: top; }
+.history-table td:nth-child(2) > * { display: block; }
+.ledger-type { text-transform: capitalize; font-weight: 600; }
+.ledger-reference { overflow-wrap: anywhere; max-width: 280px; }
+.ledger-money { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+.history-pagination { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 24px; }
+.recent-activity-list { list-style: none; padding: 0; }
+.recent-activity-list li { display: flex; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--border); }
+.recent-activity-list li > div { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.recent-activity-list .muted { font-size: .8125rem; text-transform: capitalize; }
+@media (max-width: 800px) { .history-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .history-filters { grid-template-columns: minmax(0, 1fr); padding: 20px; } .recent-activity-list li { flex-wrap: wrap; } }

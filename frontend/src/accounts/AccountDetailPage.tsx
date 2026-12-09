@@ -58,6 +58,7 @@ export default function AccountDetailPage() {
               <Link className="action-link" to={'/movement?accountId=' + account.id + '&action=transfer'}>Transfer</Link>
             </nav>
           )}
+          <Link className="action-link" to={'/history?accountId=' + encodeURIComponent(account.id)}>View account history</Link>
           <dl className="session-details detail-panel">
             <div>
               <dt>Account number</dt>

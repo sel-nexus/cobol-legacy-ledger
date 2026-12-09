@@ -121,7 +121,23 @@ export default function AccountsPage() {
               )}
               <section className="activity-panel" aria-labelledby="activity-title">
                 <h2 id="activity-title">Recent activity</h2>
-                <p className="muted">No activity to show. Your account balances above reflect stored account state.</p>
+                <Link to="/history">View all history</Link>
+                {dashboard.recentActivity.length === 0 ? (
+                  <p className="muted">No activity yet. Successful movements will appear here.</p>
+                ) : (
+                  <ul className="recent-activity-list">
+                    {dashboard.recentActivity.map((item, index) => (
+                      <li key={item.reference + item.accountId + index}>
+                        <div>
+                          <Link to={'/history?accountId=' + encodeURIComponent(item.accountId)}>{dashboard.accounts.find(account => account.id === item.accountId)?.name || 'Account'} · •••• {item.accountId.slice(-4)}</Link>
+                          <strong>{item.description || item.type.replaceAll('_', ' ').toLowerCase()}</strong>
+                          <span className="muted">{item.type.replaceAll('_', ' ').toLowerCase()} · {new Date(item.createdAt).toLocaleDateString(undefined, { timeZone: 'UTC' })}</span>
+                        </div>
+                        <strong className="ledger-money">{item.type === 'DEPOSIT' || item.type === 'TRANSFER_IN' ? '+' : '−'}{money(item.amount)}</strong>
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </section>
             </section>
             <section className="create-account-panel" id="create-account" aria-labelledby="create-title">

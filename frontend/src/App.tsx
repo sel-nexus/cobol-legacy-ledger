@@ -6,6 +6,7 @@ import Layout from './shared/Layout';
 import AccountsPage from './accounts/AccountsPage';
 import AccountDetailPage from './accounts/AccountDetailPage';
 import MovementPage from './movement/MovementPage';
+import HistoryPage from './history/HistoryPage';
 
 /** Reject unsigned entry before mounting a protected page. */
 function ProtectedHome() {
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="/" element={<AccountsPage />} />
           <Route path="/accounts/:id" element={<AccountDetailPage />} />
           <Route path="/movement" element={<MovementPage />} />
+          <Route path="/history" element={<HistoryPage />} />
         </Route>
         <Route path="*" element={readSession() ? <NotFound /> : <Navigate to="/login" replace />} />
       </Routes>

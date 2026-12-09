@@ -12,7 +12,7 @@ export interface Account {
   currency: 'USD';
   createdAt: string;
 }
-/** Describe the future persisted history projection, never synthesized client activity. */
+/** Describe actual persisted movement activity, never synthesized client records. */
 export interface RecentActivity {
   reference: string;
   accountId: string;
@@ -44,3 +44,10 @@ export interface MovementResponse {
 }
 /** Describe both committed balances from one atomic transfer. */
 export interface TransferResponse { reference: string; sourceBalance: string; targetBalance: string }
+
+/** Restrict history to the four persisted movement types. */
+export type HistoryType = 'DEPOSIT' | 'WITHDRAWAL' | 'TRANSFER_IN' | 'TRANSFER_OUT';
+/** Identify a persisted ledger row even when transfer timestamps match. */
+export interface HistoryItem extends RecentActivity { id: string; type: HistoryType }
+/** Describe zero-based pages with exact server totals. */
+export interface HistoryResponse { items: HistoryItem[]; total: number; page: number; size: number }
