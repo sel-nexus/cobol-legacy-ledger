@@ -1,18 +1,55 @@
-# ================================================================
-# docker-compose.yml — cobol-legacy-ledger
-# Single command: docker compose up
-# ================================================================
-
+# Modern customer portal runtime
 services:
-  app:
-    build: .
-    ports:
-      - "8000:8000"
-    volumes:
-      - cobol-data:/app/COBOL-BANKING/data
+  db:
+    image: postgres:16-alpine
     environment:
-      - PYTHONUNBUFFERED=1
+      POSTGRES_USER: ${DB_USERNAME:-banking}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in the environment}
+      POSTGRES_DB: ${DB_NAME:-banking_demo}
+    volumes:
+      - banking-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
     restart: unless-stopped
-
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: jdbc:postgresql://db:5432/postgres
+      DB_NAME: ${DB_NAME:-banking_demo}
+      DB_USERNAME: ${DB_USERNAME:-banking}
+      DB_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in the environment}
+      DB_PROVISION: "false"
+      DB_POOL_SIZE: ${DB_POOL_SIZE:-10}
+      SERVER_PORT: "8080"
+      CORS_ALLOWED_ORIGINS: ${CORS_ALLOWED_ORIGINS:-}
+      SESSION_TTL: ${SESSION_TTL:-PT8H}
+      SEED_ON_STARTUP: ${SEED_ON_STARTUP:-true}
+      DEMO_PASSWORD: ${DEMO_PASSWORD:-Riverbank-demo-2026}
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    restart: unless-stopped
+  frontend:
+    build: ./frontend
+    ports:
+      - "${FRONTEND_PORT:-3000}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/api/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
 volumes:
-  cobol-data:
+  banking-data:

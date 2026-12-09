@@ -16,3 +16,26 @@ __pycache__/
 logs/
 simulation/
 .playwright-mcp/
+
+# Modern Java/React application and local configuration
+node_modules/
+dist/
+build/
+target/
+coverage/
+.env
+.env.local
+.env.*.local
+.idea/
+*.iml
+*.class
+playwright-report/
+test-results/
+# Pipeline handoff state and graph extraction caches (keep graph.json tracked)
+PLAN.md
+todos.yaml
+developer_metadata.json
+publish_manifest.yaml
+test_report.yaml
+graphify-out/cache/
+graphify-out/cost.json

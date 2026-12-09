@@ -1,3 +1,86 @@
+# Modern Digital Banking
+
+The customer application is **Java 21 + Spring Boot 3.5.7 + Maven**, with PostgreSQL 16 and a React/TypeScript/Vite frontend. Original COBOL/Python educational sources remain below as historical context; Python is not required to run the modern portal.
+
+## Run the modern application
+
+Requirements: Docker Engine + Compose, or Java 21/Maven, Node 22+ and PostgreSQL 16 for native development.
+
+```bash
+export DB_PASSWORD=local-example-change-me # demonstration only; replace for deployment
+ docker compose up --build -d
+```
+
+Open http://localhost:3000. Health: `/api/health`. Modern services are `frontend`, `backend`, and `db`; PostgreSQL uses the persistent `banking-data` volume. Restart with `docker compose restart backend`; do not use `down --volumes` unless deliberately deleting all demo/customer data. The legacy root Dockerfile and Compose profile were removed for the modern deployment; historical sources remain available.
+
+### Demo customers
+
+Select a customer on login to fill the demo credentials:
+
+| Customer | Email | Default demo password |
+|---|---|---|
+| Maya Bennett | maya@example.com | Riverbank-demo-2026 |
+| Oliver Chen | oliver@example.com | Riverbank-demo-2026 |
+
+Set `SEED_ON_STARTUP=true` and `DEMO_PASSWORD` to initialize demo users, accounts and actual transaction history. The seed is idempotent and never resets balances/activity. Startup fails if initialization fails. Changing DEMO_PASSWORD does not replace an existing customer's password. Use only public demo credentials, never a real banking password.
+
+### Native development
+
+Create an application PostgreSQL database and an application role with schema privileges. Read `backend/.env.example` for the full configuration contract. `DATABASE_URL` is a JDBC maintenance URL; `DB_NAME` selects the application database. With `DB_PROVISION=true`, the configured role needs CREATEDB; otherwise create DB_NAME first and use `DB_PROVISION=false`. For production use a preprovisioned database and least-privilege role.
+
+```bash
+export DATABASE_URL=jdbc:postgresql://localhost:5432/postgres
+export DB_NAME=banking_demo DB_USERNAME=banking DB_PASSWORD=local-example-change-me
+export DB_PROVISION=false SEED_ON_STARTUP=true DEMO_PASSWORD=Riverbank-demo-2026
+export CORS_ALLOWED_ORIGINS=http://localhost:5173
+mvn -f backend/pom.xml spring-boot:run
+# separate terminal
+cd frontend
+npm ci --no-bin-links
+npm run dev
+```
+
+Backend defaults to port 8080, frontend development to 5173. Vite proxies `/api` to `API_PROXY_TARGET`; the shipped client defaults to same-origin `/api/v1`. Copy `frontend/.env.example` to `frontend/.env` for local overrides. Java reads environment placeholders in `backend/src/main/resources/application.yml`; it does not load `.env` automatically. Flyway applies the three committed schema migrations before seeding. Configure TLS, external credentials, origin policy and secret management for any hosted deployment; this release is not regulated-production certification.
+
+## Modern tests and builds
+
+Provision a separate PostgreSQL test database ending `_test` and its role. Fixtures refuse other names before migrations and deletes. The local verified setup used `banking_sessions_test`, role `banking_test`.
+
+```bash
+export TEST_DATABASE_URL=jdbc:postgresql://localhost:5432/postgres
+export TEST_DB_NAME=banking_sessions_test TEST_DB_USERNAME=banking_test
+export TEST_DB_PASSWORD=local-test-example-change-me
+mvn -f backend/pom.xml test
+mvn -f backend/pom.xml -DskipTests package
+cd frontend
+npm test
+npm run build
+node node_modules/@playwright/test/cli.js test --list
+```
+
+Browser tests use real Java HTTP APIs and PostgreSQL, not mocked banking responses. Against a running Compose stack:
+
+```bash
+cd frontend
+TMPDIR=/tmp E2E_BASE_URL=http://localhost:3000 E2E_API_URL=http://localhost:3000 npm run e2e
+# separate visual evidence, not a duplicate journey run
+TMPDIR=/tmp E2E_BASE_URL=http://localhost:3000 node visual-preflight.ts
+```
+
+Install the configured Playwright Chromium build if missing: `node node_modules/@playwright/test/cli.js install --no-shell chromium`. In the task sandbox pass `PLAYWRIGHT_BROWSERS_PATH="$NEXUS_PLAYWRIGHT_BROWSERS_PATH"` when the matching baked browser exists. `TMPDIR=/tmp` avoids overly long Chromium Unix socket paths.
+
+Verified modern results: 87 Java tests (including 2 cross-feature integration tests), 50 React/client tests, 28 desktop/mobile browser journeys; strict TypeScript/Vite, executable Maven packaging and Compose build/start all passed. Restart retained the existing session, accounts, balances and recent history. Visual capture covers desktop/tablet/mobile login, dashboard and empty/error history states; no horizontal page overflow or font-load errors remained. Independent critic: PASS 1.00, zero high failures, round 2. Full executed evidence and recovery details are in the published test report.
+
+## Banking scope and legacy limits
+
+Deposits, withdrawals and transfers operate only on owned active USD accounts. Amounts must be positive decimal strings with at most two fractional digits and fit `numeric(12,2)`. Withdrawal limit: $50,000 per operation, subject to sufficient funds; transfers are between distinct owned accounts and do not inherit that limit. Transfers update two balances and matching history legs atomically. History supports literal description/reference search, account/type/UTC-date filters and stable pagination.
+
+See [modernization evidence](docs/MODERNIZATION.md) and [changelog](CHANGELOG.md) for confirmed COBOL rules, corrected transfer/history defects and new security decisions. No complete behavioral equivalence, legacy-data import, external payment rails, payroll/batch modernization or regulatory certification is claimed.
+
+Original baseline was 711 passed, 26 failed, 8 skipped, 1 expected failure: Makefile disables pytest-asyncio; simulator tests lack seeded data; `make build` fails on scripts/build.sh permissions. Those untouched legacy issues are not reported as modern-suite success. Historical claims below are preserved from the original README and are not current verification attestations.
+
+---
+
 # COBOL Legacy Ledger
 
 [![Live Demo](https://img.shields.io/badge/%F0%9F%9A%80_Live_Demo-Try_It_Now-blue?style=for-the-badge)](https://cobol-legacy-ledger-production.up.railway.app/console/)

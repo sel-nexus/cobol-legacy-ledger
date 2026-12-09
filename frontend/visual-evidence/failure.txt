@@ -1,0 +1,35 @@
+M
+Modern Digital Banking
+
+YOUR PERSONAL BANKING PORTAL
+
+A clearer place
+to begin.
+
+Your identity. Your access. A secure session that stays in your control.
+
+Customer access · Demonstration environment
+
+WELCOME BACK
+
+Sign in to your portal
+
+Enter your credentials to start a secure session.
+
+Try a demo customer
+Choose a customer
+Maya Bennett · Customer · maya@example.com
+Oliver Chen · Customer · oliver@example.com
+
+Public demo identities only. Never use a real banking password.
+
+Email address
+Password
+
+Unable to complete the request.
+
+Sign in
+
+Sessions expire automatically. Signing out revokes access immediately.
+
+New customer? Create your profile

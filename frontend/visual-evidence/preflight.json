@@ -1,0 +1,1022 @@
+[
+  {
+    "name": "desktop",
+    "state": "login",
+    "screenshot": "visual-evidence/desktop-login.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- main:\n  - region \"Modern Digital Banking\":\n    - link \"Modern Digital Banking\":\n      - /url: /login\n    - paragraph: YOUR PERSONAL BANKING PORTAL\n    - heading \"A clearer place to begin.\" [level=1]\n    - paragraph: Your identity. Your access. A secure session that stays in your control.\n    - paragraph: Customer access · Demonstration environment\n  - region \"Sign in to your portal\":\n    - paragraph: WELCOME BACK\n    - heading \"Sign in to your portal\" [level=2]\n    - paragraph: Enter your credentials to start a secure session.\n    - text: Try a demo customer\n    - combobox \"Try a demo customer\":\n      - option \"Choose a customer\" [selected]\n      - option \"Maya Bennett · Customer · maya@example.com\"\n      - option \"Oliver Chen · Customer · oliver@example.com\"\n    - paragraph: Public demo identities only. Never use a real banking password.\n    - text: Email address\n    - textbox \"Email address\"\n    - text: Password\n    - textbox \"Password\"\n    - button \"Sign in\"\n    - paragraph: Sessions expire automatically. Signing out revokes access immediately.\n    - paragraph:\n      - text: New customer?\n      - link \"Create your profile\":\n        - /url: /register",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><main class=\"login-shell\" id=\"main-content\"><section class=\"login-story\" aria-label=\"Modern Digital Banking\"><a class=\"brand brand-light\" href=\"/login\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><div><p class=\"eyebrow\">YOUR PERSONAL BANKING PORTAL</p><h1>A clearer place<br>to begin.</h1><p class=\"story-copy\">Your identity. Your access. A secure session that stays in your control.</p></div><p class=\"story-footnote\">Customer access · Demonstration environment</p></section><section class=\"login-panel\" aria-labelledby=\"login-heading\"><p class=\"eyebrow\">WELCOME BACK</p><h2 id=\"login-heading\">Sign in to your portal</h2><p class=\"muted\">Enter your credentials to start a secure session.</p><form novalidate=\"\" aria-busy=\"false\"><label for=\"demo-customer\">Try a demo customer</label><select id=\"demo-customer\"><option value=\"\" selected=\"\">Choose a customer</option><option value=\"maya@example.com\">Maya Bennett · Customer · maya@example.com</option><option value=\"oliver@example.com\">Oliver Chen · Customer · oliver@example.com</option></select><p class=\"field-hint\">Public demo identities only. Never use a real banking password.</p><div class=\"form-divider\"></div><label for=\"email\">Email address</label><input id=\"email\" type=\"email\" autocomplete=\"username\" required=\"\" aria-required=\"true\" aria-invalid=\"false\" value=\"\" style=\"\"><label for=\"password\">Password</label><input id=\"password\" type=\"password\" autocomplete=\"current-password\" required=\"\" aria-required=\"true\" aria-invalid=\"false\" value=\"\" style=\"\"><button class=\"primary full-width\" type=\"submit\">Sign in</button></form><p class=\"session-note\">Sessions expire automatically. Signing out revokes access immediately.</p><p class=\"session-note\">New customer? <a href=\"/register\" data-discover=\"true\">Create your profile</a></p></section></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "desktop",
+    "state": "dashboard",
+    "screenshot": "visual-evidence/desktop-dashboard.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: YOUR MONEY, IN VIEW\n  - heading \"Your accounts\" [level=1]\n  - paragraph: A clear view of every account you own. All balances in USD.\n  - link \"Open an account\":\n    - /url: \"#create-account\"\n  - region \"Balance overview\":\n    - paragraph: Total balance\n    - paragraph: $18,008.03\n    - text: Across your owned accounts · USD\n    - strong: \"3\"\n    - text: accounts\n  - region \"Account overview\":\n    - heading \"Account overview\" [level=2]\n    - list:\n      - listitem:\n        - link \"Everyday checking Checking · •••• 1 $4,172.33 ACTIVE\":\n          - /url: /accounts/1\n          - strong: Everyday checking\n          - text: Checking · •••• 1\n          - strong: $4,172.33\n          - text: ACTIVE\n        - navigation \"Everyday checking actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=1&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=1&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=1&action=transfer\n      - listitem:\n        - link \"Rainy day reserve Savings · •••• 2 $12,990.20 ACTIVE\":\n          - /url: /accounts/2\n          - strong: Rainy day reserve\n          - text: Savings · •••• 2\n          - strong: $12,990.20\n          - text: ACTIVE\n        - navigation \"Rainy day reserve actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=2&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=2&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=2&action=transfer\n      - listitem:\n        - link \"Travel fund Savings · •••• 3 $845.50 ACTIVE\":\n          - /url: /accounts/3\n          - strong: Travel fund\n          - text: Savings · •••• 3\n          - strong: $845.50\n          - text: ACTIVE\n        - navigation \"Travel fund actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=3&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=3&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=3&action=transfer\n    - region \"Recent activity\":\n      - heading \"Recent activity\" [level=2]\n      - link \"View all history\":\n        - /url: /history\n      - list:\n        - listitem:\n          - link \"Travel fund · •••• 3\":\n            - /url: /history?accountId=3\n          - strong: Summer trip contribution\n          - text: transfer in · 12/9/2026\n          - strong: +$120.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Summer trip contribution\n          - text: transfer out · 12/9/2026\n          - strong: −$120.00\n        - listitem:\n          - link \"Rainy day reserve · •••• 2\":\n            - /url: /history?accountId=2\n          - strong: Rainy day contribution\n          - text: transfer in · 12/9/2026\n          - strong: +$350.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Rainy day contribution\n          - text: transfer out · 12/9/2026\n          - strong: −$350.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Weekly groceries\n          - text: withdrawal · 12/9/2026\n          - strong: −$183.42\n  - region \"Open an account\":\n    - paragraph: MAKE ROOM FOR YOUR PLANS\n    - heading \"Open an account\" [level=2]\n    - paragraph: Choose a name that means something to you. Every new account starts at $0.00.\n    - text: Account name\n    - textbox \"Account name\"\n    - paragraph: 1–30 characters. For example, Everyday checking.\n    - text: Account type\n    - combobox \"Account type\":\n      - option \"Checking\" [selected]\n      - option \"Savings\"\n    - button \"Create account\"",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>Your accounts | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a aria-current=\"page\" class=\"active\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"\" href=\"/history\" data-discover=\"true\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"accounts-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">YOUR MONEY, IN VIEW</p><h1>Your accounts</h1><p class=\"muted\">A clear view of every account you own. All balances in USD.</p></div><a class=\"action-link\" href=\"#create-account\">Open an account</a></div><section class=\"balance-summary\" aria-label=\"Balance overview\"><div><p>Total balance</p><p class=\"total-amount\">$18,008.03</p><span>Across your owned accounts · USD</span></div><div class=\"account-count\"><strong>3</strong><span>accounts</span></div></section><div class=\"accounts-columns\"><section aria-labelledby=\"account-list-title\"><h2 id=\"account-list-title\">Account overview</h2><ul class=\"account-list\"><li><a class=\"account-row\" href=\"/accounts/1\" data-discover=\"true\"><div><strong>Everyday checking</strong><span class=\"muted\">Checking · •••• 1</span></div><div class=\"account-row-balance\"><strong>$4,172.33</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Everyday checking actions\"><a href=\"/movement?accountId=1&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=1&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=1&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li><li><a class=\"account-row\" href=\"/accounts/2\" data-discover=\"true\"><div><strong>Rainy day reserve</strong><span class=\"muted\">Savings · •••• 2</span></div><div class=\"account-row-balance\"><strong>$12,990.20</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Rainy day reserve actions\"><a href=\"/movement?accountId=2&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=2&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=2&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li><li><a class=\"account-row\" href=\"/accounts/3\" data-discover=\"true\"><div><strong>Travel fund</strong><span class=\"muted\">Savings · •••• 3</span></div><div class=\"account-row-balance\"><strong>$845.50</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Travel fund actions\"><a href=\"/movement?accountId=3&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=3&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=3&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li></ul><section class=\"activity-panel\" aria-labelledby=\"activity-title\"><h2 id=\"activity-title\">Recent activity</h2><a href=\"/history\" data-discover=\"true\">View all history</a><ul class=\"recent-activity-list\"><li><div><a href=\"/history?accountId=3\" data-discover=\"true\">Travel fund · •••• 3</a><strong>Summer trip contribution</strong><span class=\"muted\">transfer in · 12/9/2026</span></div><strong class=\"ledger-money\">+$120.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Summer trip contribution</strong><span class=\"muted\">transfer out · 12/9/2026</span></div><strong class=\"ledger-money\">−$120.00</strong></li><li><div><a href=\"/history?accountId=2\" data-discover=\"true\">Rainy day reserve · •••• 2</a><strong>Rainy day contribution</strong><span class=\"muted\">transfer in · 12/9/2026</span></div><strong class=\"ledger-money\">+$350.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Rainy day contribution</strong><span class=\"muted\">transfer out · 12/9/2026</span></div><strong class=\"ledger-money\">−$350.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Weekly groceries</strong><span class=\"muted\">withdrawal · 12/9/2026</span></div><strong class=\"ledger-money\">−$183.42</strong></li></ul></section></section><section class=\"create-account-panel\" id=\"create-account\" aria-labelledby=\"create-title\"><p class=\"eyebrow\">MAKE ROOM FOR YOUR PLANS</p><h2 id=\"create-title\">Open an account</h2><p class=\"muted\">Choose a name that means something to you. Every new account starts at $0.00.</p><form novalidate=\"\"><label for=\"account-name\">Account name</label><input id=\"account-name\" maxlength=\"30\" aria-required=\"true\" aria-invalid=\"false\" aria-describedby=\"account-name-hint\" value=\"\" style=\"\"><p class=\"field-hint\" id=\"account-name-hint\">1–30 characters. For example, Everyday checking.</p><label for=\"account-type\">Account type</label><select id=\"account-type\" aria-required=\"true\" aria-invalid=\"false\"><option value=\"CHECKING\">Checking</option><option value=\"SAVINGS\">Savings</option></select><button class=\"primary full-width\">Create account</button></form></section></div></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "desktop",
+    "state": "empty",
+    "screenshot": "visual-evidence/desktop-empty.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: EVERY MOVEMENT, IN VIEW\n  - heading \"History\" [level=1]\n  - paragraph: Search your account activity. Dates include the whole day in UTC. All amounts in USD.\n  - link \"Move money\":\n    - /url: /movement\n  - text: Account\n  - combobox \"Account\":\n    - option \"All accounts\" [selected]\n    - option \"Everyday checking · •••• 1\"\n    - option \"Rainy day reserve · •••• 2\"\n    - option \"Travel fund · •••• 3\"\n  - text: Description or reference\n  - searchbox \"Description or reference\": no-match-visual-preflight\n  - text: Up to 100 characters; % and _ are literal text. Movement type\n  - combobox \"Movement type\":\n    - option \"All types\" [selected]\n    - option \"Deposit\"\n    - option \"Withdrawal\"\n    - option \"Transfer in\"\n    - option \"Transfer out\"\n  - text: From date (UTC)\n  - textbox \"From date (UTC)\"\n  - text: To date (UTC)\n  - textbox \"To date (UTC)\"\n  - text: Rows per page\n  - combobox \"Rows per page\":\n    - option \"5\"\n    - option \"10\"\n    - option \"20\" [selected]\n    - option \"50\"\n    - option \"100\"\n  - button \"Apply filters\"\n  - button \"Clear filters\"\n  - region \"History results\":\n    - status: 0 movements found\n    - heading \"No movements found\" [level=2]\n    - paragraph: Try a wider date range or clear the filters. Successful movements appear here after they are saved.\n    - navigation \"History pagination\":\n      - button \"Previous page\" [disabled]\n      - text: Page 1 of 1\n      - button \"Next page\" [disabled]",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>History | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a class=\"\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"active\" href=\"/history\" data-discover=\"true\" aria-current=\"page\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"history-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">EVERY MOVEMENT, IN VIEW</p><h1>History</h1><p class=\"muted\">Search your account activity. Dates include the whole day in UTC. All amounts in USD.</p></div><a class=\"action-link\" href=\"/movement\" data-discover=\"true\">Move money</a></div><form class=\"history-filters\"><div><label for=\"history-account\">Account</label><select id=\"history-account\"><option value=\"\">All accounts</option><option value=\"1\">Everyday checking · •••• 1</option><option value=\"2\">Rainy day reserve · •••• 2</option><option value=\"3\">Travel fund · •••• 3</option></select></div><div><label for=\"history-search\">Description or reference</label><input id=\"history-search\" type=\"search\" maxlength=\"100\" aria-describedby=\"history-search-hint\" value=\"no-match-visual-preflight\" style=\"\"><span id=\"history-search-hint\" class=\"field-hint\">Up to 100 characters; % and _ are literal text.</span></div><div><label for=\"history-type\">Movement type</label><select id=\"history-type\"><option value=\"\">All types</option><option value=\"DEPOSIT\">Deposit</option><option value=\"WITHDRAWAL\">Withdrawal</option><option value=\"TRANSFER_IN\">Transfer in</option><option value=\"TRANSFER_OUT\">Transfer out</option></select></div><div><label for=\"history-from\">From date (UTC)</label><input id=\"history-from\" type=\"date\" value=\"\" style=\"\"></div><div><label for=\"history-to\">To date (UTC)</label><input id=\"history-to\" type=\"date\" aria-invalid=\"false\" value=\"\" style=\"\"></div><div><label for=\"history-size\">Rows per page</label><select id=\"history-size\"><option value=\"5\">5</option><option value=\"10\">10</option><option value=\"20\">20</option><option value=\"50\">50</option><option value=\"100\">100</option></select></div><div class=\"history-filter-actions\"><button class=\"primary\">Apply filters</button><button type=\"button\" class=\"secondary\">Clear filters</button></div></form><section aria-label=\"History results\"><p role=\"status\">0 movements found</p><div class=\"empty-panel\"><h2>No movements found</h2><p class=\"muted\">Try a wider date range or clear the filters. Successful movements appear here after they are saved.</p></div><nav class=\"history-pagination\" aria-label=\"History pagination\"><button class=\"secondary\" disabled=\"\">Previous page</button><span>Page 1 of 1</span><button class=\"secondary\" disabled=\"\">Next page</button></nav></section></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "desktop",
+    "state": "error",
+    "screenshot": "visual-evidence/desktop-error.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: EVERY MOVEMENT, IN VIEW\n  - heading \"History\" [level=1]\n  - paragraph: Search your account activity. Dates include the whole day in UTC. All amounts in USD.\n  - link \"Move money\":\n    - /url: /movement\n  - text: Account\n  - combobox \"Account\":\n    - option \"All accounts\" [selected]\n    - option \"Everyday checking · •••• 1\"\n    - option \"Rainy day reserve · •••• 2\"\n    - option \"Travel fund · •••• 3\"\n  - text: Description or reference\n  - searchbox \"Description or reference\": no-match-visual-preflight\n  - text: Up to 100 characters; % and _ are literal text. Movement type\n  - combobox \"Movement type\":\n    - option \"All types\" [selected]\n    - option \"Deposit\"\n    - option \"Withdrawal\"\n    - option \"Transfer in\"\n    - option \"Transfer out\"\n  - text: From date (UTC)\n  - textbox \"From date (UTC)\": 2026-12-10\n  - text: To date (UTC)\n  - textbox \"To date (UTC)\" [invalid]: 2026-12-01\n  - alert: End date must be on or after start date.\n  - text: Rows per page\n  - combobox \"Rows per page\":\n    - option \"5\"\n    - option \"10\"\n    - option \"20\" [selected]\n    - option \"50\"\n    - option \"100\"\n  - button \"Apply filters\"\n  - button \"Clear filters\"\n  - region \"History results\":\n    - status: 0 movements found\n    - heading \"No movements found\" [level=2]\n    - paragraph: Try a wider date range or clear the filters. Successful movements appear here after they are saved.\n    - navigation \"History pagination\":\n      - button \"Previous page\" [disabled]\n      - text: Page 1 of 1\n      - button \"Next page\" [disabled]",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>History | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a class=\"\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"active\" href=\"/history\" data-discover=\"true\" aria-current=\"page\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"history-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">EVERY MOVEMENT, IN VIEW</p><h1>History</h1><p class=\"muted\">Search your account activity. Dates include the whole day in UTC. All amounts in USD.</p></div><a class=\"action-link\" href=\"/movement\" data-discover=\"true\">Move money</a></div><form class=\"history-filters\"><div><label for=\"history-account\">Account</label><select id=\"history-account\"><option value=\"\">All accounts</option><option value=\"1\">Everyday checking · •••• 1</option><option value=\"2\">Rainy day reserve · •••• 2</option><option value=\"3\">Travel fund · •••• 3</option></select></div><div><label for=\"history-search\">Description or reference</label><input id=\"history-search\" type=\"search\" maxlength=\"100\" aria-describedby=\"history-search-hint\" value=\"no-match-visual-preflight\" style=\"\"><span id=\"history-search-hint\" class=\"field-hint\">Up to 100 characters; % and _ are literal text.</span></div><div><label for=\"history-type\">Movement type</label><select id=\"history-type\"><option value=\"\">All types</option><option value=\"DEPOSIT\">Deposit</option><option value=\"WITHDRAWAL\">Withdrawal</option><option value=\"TRANSFER_IN\">Transfer in</option><option value=\"TRANSFER_OUT\">Transfer out</option></select></div><div><label for=\"history-from\">From date (UTC)</label><input id=\"history-from\" type=\"date\" value=\"2026-12-10\" style=\"\"></div><div><label for=\"history-to\">To date (UTC)</label><input id=\"history-to\" type=\"date\" aria-invalid=\"true\" value=\"2026-12-01\" style=\"\" aria-describedby=\"history-date-error\"><p class=\"field-error\" id=\"history-date-error\" role=\"alert\">End date must be on or after start date.</p></div><div><label for=\"history-size\">Rows per page</label><select id=\"history-size\"><option value=\"5\">5</option><option value=\"10\">10</option><option value=\"20\">20</option><option value=\"50\">50</option><option value=\"100\">100</option></select></div><div class=\"history-filter-actions\"><button class=\"primary\">Apply filters</button><button type=\"button\" class=\"secondary\">Clear filters</button></div></form><section aria-label=\"History results\"><p role=\"status\">0 movements found</p><div class=\"empty-panel\"><h2>No movements found</h2><p class=\"muted\">Try a wider date range or clear the filters. Successful movements appear here after they are saved.</p></div><nav class=\"history-pagination\" aria-label=\"History pagination\"><button class=\"secondary\" disabled=\"\">Previous page</button><span>Page 1 of 1</span><button class=\"secondary\" disabled=\"\">Next page</button></nav></section></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "tablet",
+    "state": "login",
+    "screenshot": "visual-evidence/tablet-login.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- main:\n  - region \"Modern Digital Banking\":\n    - link \"Modern Digital Banking\":\n      - /url: /login\n    - paragraph: YOUR PERSONAL BANKING PORTAL\n    - heading \"A clearer place to begin.\" [level=1]\n    - paragraph: Your identity. Your access. A secure session that stays in your control.\n    - paragraph: Customer access · Demonstration environment\n  - region \"Sign in to your portal\":\n    - paragraph: WELCOME BACK\n    - heading \"Sign in to your portal\" [level=2]\n    - paragraph: Enter your credentials to start a secure session.\n    - text: Try a demo customer\n    - combobox \"Try a demo customer\":\n      - option \"Choose a customer\" [selected]\n      - option \"Maya Bennett · Customer · maya@example.com\"\n      - option \"Oliver Chen · Customer · oliver@example.com\"\n    - paragraph: Public demo identities only. Never use a real banking password.\n    - text: Email address\n    - textbox \"Email address\"\n    - text: Password\n    - textbox \"Password\"\n    - button \"Sign in\"\n    - paragraph: Sessions expire automatically. Signing out revokes access immediately.\n    - paragraph:\n      - text: New customer?\n      - link \"Create your profile\":\n        - /url: /register",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><main class=\"login-shell\" id=\"main-content\"><section class=\"login-story\" aria-label=\"Modern Digital Banking\"><a class=\"brand brand-light\" href=\"/login\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><div><p class=\"eyebrow\">YOUR PERSONAL BANKING PORTAL</p><h1>A clearer place<br>to begin.</h1><p class=\"story-copy\">Your identity. Your access. A secure session that stays in your control.</p></div><p class=\"story-footnote\">Customer access · Demonstration environment</p></section><section class=\"login-panel\" aria-labelledby=\"login-heading\"><p class=\"eyebrow\">WELCOME BACK</p><h2 id=\"login-heading\">Sign in to your portal</h2><p class=\"muted\">Enter your credentials to start a secure session.</p><form novalidate=\"\" aria-busy=\"false\"><label for=\"demo-customer\">Try a demo customer</label><select id=\"demo-customer\"><option value=\"\" selected=\"\">Choose a customer</option><option value=\"maya@example.com\">Maya Bennett · Customer · maya@example.com</option><option value=\"oliver@example.com\">Oliver Chen · Customer · oliver@example.com</option></select><p class=\"field-hint\">Public demo identities only. Never use a real banking password.</p><div class=\"form-divider\"></div><label for=\"email\">Email address</label><input id=\"email\" type=\"email\" autocomplete=\"username\" required=\"\" aria-required=\"true\" aria-invalid=\"false\" value=\"\" style=\"\"><label for=\"password\">Password</label><input id=\"password\" type=\"password\" autocomplete=\"current-password\" required=\"\" aria-required=\"true\" aria-invalid=\"false\" value=\"\" style=\"\"><button class=\"primary full-width\" type=\"submit\">Sign in</button></form><p class=\"session-note\">Sessions expire automatically. Signing out revokes access immediately.</p><p class=\"session-note\">New customer? <a href=\"/register\" data-discover=\"true\">Create your profile</a></p></section></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "tablet",
+    "state": "dashboard",
+    "screenshot": "visual-evidence/tablet-dashboard.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loading"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: YOUR MONEY, IN VIEW\n  - heading \"Your accounts\" [level=1]\n  - paragraph: A clear view of every account you own. All balances in USD.\n  - link \"Open an account\":\n    - /url: \"#create-account\"\n  - region \"Balance overview\":\n    - paragraph: Total balance\n    - paragraph: $18,008.03\n    - text: Across your owned accounts · USD\n    - strong: \"3\"\n    - text: accounts\n  - region \"Account overview\":\n    - heading \"Account overview\" [level=2]\n    - list:\n      - listitem:\n        - link \"Everyday checking Checking · •••• 1 $4,172.33 ACTIVE\":\n          - /url: /accounts/1\n          - strong: Everyday checking\n          - text: Checking · •••• 1\n          - strong: $4,172.33\n          - text: ACTIVE\n        - navigation \"Everyday checking actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=1&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=1&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=1&action=transfer\n      - listitem:\n        - link \"Rainy day reserve Savings · •••• 2 $12,990.20 ACTIVE\":\n          - /url: /accounts/2\n          - strong: Rainy day reserve\n          - text: Savings · •••• 2\n          - strong: $12,990.20\n          - text: ACTIVE\n        - navigation \"Rainy day reserve actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=2&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=2&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=2&action=transfer\n      - listitem:\n        - link \"Travel fund Savings · •••• 3 $845.50 ACTIVE\":\n          - /url: /accounts/3\n          - strong: Travel fund\n          - text: Savings · •••• 3\n          - strong: $845.50\n          - text: ACTIVE\n        - navigation \"Travel fund actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=3&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=3&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=3&action=transfer\n    - region \"Recent activity\":\n      - heading \"Recent activity\" [level=2]\n      - link \"View all history\":\n        - /url: /history\n      - list:\n        - listitem:\n          - link \"Travel fund · •••• 3\":\n            - /url: /history?accountId=3\n          - strong: Summer trip contribution\n          - text: transfer in · 12/9/2026\n          - strong: +$120.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Summer trip contribution\n          - text: transfer out · 12/9/2026\n          - strong: −$120.00\n        - listitem:\n          - link \"Rainy day reserve · •••• 2\":\n            - /url: /history?accountId=2\n          - strong: Rainy day contribution\n          - text: transfer in · 12/9/2026\n          - strong: +$350.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Rainy day contribution\n          - text: transfer out · 12/9/2026\n          - strong: −$350.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Weekly groceries\n          - text: withdrawal · 12/9/2026\n          - strong: −$183.42\n  - region \"Open an account\":\n    - paragraph: MAKE ROOM FOR YOUR PLANS\n    - heading \"Open an account\" [level=2]\n    - paragraph: Choose a name that means something to you. Every new account starts at $0.00.\n    - text: Account name\n    - textbox \"Account name\"\n    - paragraph: 1–30 characters. For example, Everyday checking.\n    - text: Account type\n    - combobox \"Account type\":\n      - option \"Checking\" [selected]\n      - option \"Savings\"\n    - button \"Create account\"",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>Your accounts | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a aria-current=\"page\" class=\"active\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"\" href=\"/history\" data-discover=\"true\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"accounts-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">YOUR MONEY, IN VIEW</p><h1>Your accounts</h1><p class=\"muted\">A clear view of every account you own. All balances in USD.</p></div><a class=\"action-link\" href=\"#create-account\">Open an account</a></div><section class=\"balance-summary\" aria-label=\"Balance overview\"><div><p>Total balance</p><p class=\"total-amount\">$18,008.03</p><span>Across your owned accounts · USD</span></div><div class=\"account-count\"><strong>3</strong><span>accounts</span></div></section><div class=\"accounts-columns\"><section aria-labelledby=\"account-list-title\"><h2 id=\"account-list-title\">Account overview</h2><ul class=\"account-list\"><li><a class=\"account-row\" href=\"/accounts/1\" data-discover=\"true\"><div><strong>Everyday checking</strong><span class=\"muted\">Checking · •••• 1</span></div><div class=\"account-row-balance\"><strong>$4,172.33</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Everyday checking actions\"><a href=\"/movement?accountId=1&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=1&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=1&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li><li><a class=\"account-row\" href=\"/accounts/2\" data-discover=\"true\"><div><strong>Rainy day reserve</strong><span class=\"muted\">Savings · •••• 2</span></div><div class=\"account-row-balance\"><strong>$12,990.20</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Rainy day reserve actions\"><a href=\"/movement?accountId=2&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=2&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=2&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li><li><a class=\"account-row\" href=\"/accounts/3\" data-discover=\"true\"><div><strong>Travel fund</strong><span class=\"muted\">Savings · •••• 3</span></div><div class=\"account-row-balance\"><strong>$845.50</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Travel fund actions\"><a href=\"/movement?accountId=3&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=3&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=3&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li></ul><section class=\"activity-panel\" aria-labelledby=\"activity-title\"><h2 id=\"activity-title\">Recent activity</h2><a href=\"/history\" data-discover=\"true\">View all history</a><ul class=\"recent-activity-list\"><li><div><a href=\"/history?accountId=3\" data-discover=\"true\">Travel fund · •••• 3</a><strong>Summer trip contribution</strong><span class=\"muted\">transfer in · 12/9/2026</span></div><strong class=\"ledger-money\">+$120.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Summer trip contribution</strong><span class=\"muted\">transfer out · 12/9/2026</span></div><strong class=\"ledger-money\">−$120.00</strong></li><li><div><a href=\"/history?accountId=2\" data-discover=\"true\">Rainy day reserve · •••• 2</a><strong>Rainy day contribution</strong><span class=\"muted\">transfer in · 12/9/2026</span></div><strong class=\"ledger-money\">+$350.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Rainy day contribution</strong><span class=\"muted\">transfer out · 12/9/2026</span></div><strong class=\"ledger-money\">−$350.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Weekly groceries</strong><span class=\"muted\">withdrawal · 12/9/2026</span></div><strong class=\"ledger-money\">−$183.42</strong></li></ul></section></section><section class=\"create-account-panel\" id=\"create-account\" aria-labelledby=\"create-title\"><p class=\"eyebrow\">MAKE ROOM FOR YOUR PLANS</p><h2 id=\"create-title\">Open an account</h2><p class=\"muted\">Choose a name that means something to you. Every new account starts at $0.00.</p><form novalidate=\"\"><label for=\"account-name\">Account name</label><input id=\"account-name\" maxlength=\"30\" aria-required=\"true\" aria-invalid=\"false\" aria-describedby=\"account-name-hint\" value=\"\" style=\"\"><p class=\"field-hint\" id=\"account-name-hint\">1–30 characters. For example, Everyday checking.</p><label for=\"account-type\">Account type</label><select id=\"account-type\" aria-required=\"true\" aria-invalid=\"false\"><option value=\"CHECKING\">Checking</option><option value=\"SAVINGS\">Savings</option></select><button class=\"primary full-width\">Create account</button></form></section></div></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "tablet",
+    "state": "empty",
+    "screenshot": "visual-evidence/tablet-empty.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: EVERY MOVEMENT, IN VIEW\n  - heading \"History\" [level=1]\n  - paragraph: Search your account activity. Dates include the whole day in UTC. All amounts in USD.\n  - link \"Move money\":\n    - /url: /movement\n  - text: Account\n  - combobox \"Account\":\n    - option \"All accounts\" [selected]\n    - option \"Everyday checking · •••• 1\"\n    - option \"Rainy day reserve · •••• 2\"\n    - option \"Travel fund · •••• 3\"\n  - text: Description or reference\n  - searchbox \"Description or reference\": no-match-visual-preflight\n  - text: Up to 100 characters; % and _ are literal text. Movement type\n  - combobox \"Movement type\":\n    - option \"All types\" [selected]\n    - option \"Deposit\"\n    - option \"Withdrawal\"\n    - option \"Transfer in\"\n    - option \"Transfer out\"\n  - text: From date (UTC)\n  - textbox \"From date (UTC)\"\n  - text: To date (UTC)\n  - textbox \"To date (UTC)\"\n  - text: Rows per page\n  - combobox \"Rows per page\":\n    - option \"5\"\n    - option \"10\"\n    - option \"20\" [selected]\n    - option \"50\"\n    - option \"100\"\n  - button \"Apply filters\"\n  - button \"Clear filters\"\n  - region \"History results\":\n    - status: 0 movements found\n    - heading \"No movements found\" [level=2]\n    - paragraph: Try a wider date range or clear the filters. Successful movements appear here after they are saved.\n    - navigation \"History pagination\":\n      - button \"Previous page\" [disabled]\n      - text: Page 1 of 1\n      - button \"Next page\" [disabled]",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>History | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a class=\"\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"active\" href=\"/history\" data-discover=\"true\" aria-current=\"page\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"history-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">EVERY MOVEMENT, IN VIEW</p><h1>History</h1><p class=\"muted\">Search your account activity. Dates include the whole day in UTC. All amounts in USD.</p></div><a class=\"action-link\" href=\"/movement\" data-discover=\"true\">Move money</a></div><form class=\"history-filters\"><div><label for=\"history-account\">Account</label><select id=\"history-account\"><option value=\"\">All accounts</option><option value=\"1\">Everyday checking · •••• 1</option><option value=\"2\">Rainy day reserve · •••• 2</option><option value=\"3\">Travel fund · •••• 3</option></select></div><div><label for=\"history-search\">Description or reference</label><input id=\"history-search\" type=\"search\" maxlength=\"100\" aria-describedby=\"history-search-hint\" value=\"no-match-visual-preflight\" style=\"\"><span id=\"history-search-hint\" class=\"field-hint\">Up to 100 characters; % and _ are literal text.</span></div><div><label for=\"history-type\">Movement type</label><select id=\"history-type\"><option value=\"\">All types</option><option value=\"DEPOSIT\">Deposit</option><option value=\"WITHDRAWAL\">Withdrawal</option><option value=\"TRANSFER_IN\">Transfer in</option><option value=\"TRANSFER_OUT\">Transfer out</option></select></div><div><label for=\"history-from\">From date (UTC)</label><input id=\"history-from\" type=\"date\" value=\"\" style=\"\"></div><div><label for=\"history-to\">To date (UTC)</label><input id=\"history-to\" type=\"date\" aria-invalid=\"false\" value=\"\" style=\"\"></div><div><label for=\"history-size\">Rows per page</label><select id=\"history-size\"><option value=\"5\">5</option><option value=\"10\">10</option><option value=\"20\">20</option><option value=\"50\">50</option><option value=\"100\">100</option></select></div><div class=\"history-filter-actions\"><button class=\"primary\">Apply filters</button><button type=\"button\" class=\"secondary\">Clear filters</button></div></form><section aria-label=\"History results\"><p role=\"status\">0 movements found</p><div class=\"empty-panel\"><h2>No movements found</h2><p class=\"muted\">Try a wider date range or clear the filters. Successful movements appear here after they are saved.</p></div><nav class=\"history-pagination\" aria-label=\"History pagination\"><button class=\"secondary\" disabled=\"\">Previous page</button><span>Page 1 of 1</span><button class=\"secondary\" disabled=\"\">Next page</button></nav></section></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "tablet",
+    "state": "error",
+    "screenshot": "visual-evidence/tablet-error.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: EVERY MOVEMENT, IN VIEW\n  - heading \"History\" [level=1]\n  - paragraph: Search your account activity. Dates include the whole day in UTC. All amounts in USD.\n  - link \"Move money\":\n    - /url: /movement\n  - text: Account\n  - combobox \"Account\":\n    - option \"All accounts\" [selected]\n    - option \"Everyday checking · •••• 1\"\n    - option \"Rainy day reserve · •••• 2\"\n    - option \"Travel fund · •••• 3\"\n  - text: Description or reference\n  - searchbox \"Description or reference\": no-match-visual-preflight\n  - text: Up to 100 characters; % and _ are literal text. Movement type\n  - combobox \"Movement type\":\n    - option \"All types\" [selected]\n    - option \"Deposit\"\n    - option \"Withdrawal\"\n    - option \"Transfer in\"\n    - option \"Transfer out\"\n  - text: From date (UTC)\n  - textbox \"From date (UTC)\": 2026-12-10\n  - text: To date (UTC)\n  - textbox \"To date (UTC)\" [invalid]: 2026-12-01\n  - alert: End date must be on or after start date.\n  - text: Rows per page\n  - combobox \"Rows per page\":\n    - option \"5\"\n    - option \"10\"\n    - option \"20\" [selected]\n    - option \"50\"\n    - option \"100\"\n  - button \"Apply filters\"\n  - button \"Clear filters\"\n  - region \"History results\":\n    - status: 0 movements found\n    - heading \"No movements found\" [level=2]\n    - paragraph: Try a wider date range or clear the filters. Successful movements appear here after they are saved.\n    - navigation \"History pagination\":\n      - button \"Previous page\" [disabled]\n      - text: Page 1 of 1\n      - button \"Next page\" [disabled]",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>History | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a class=\"\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"active\" href=\"/history\" data-discover=\"true\" aria-current=\"page\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"history-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">EVERY MOVEMENT, IN VIEW</p><h1>History</h1><p class=\"muted\">Search your account activity. Dates include the whole day in UTC. All amounts in USD.</p></div><a class=\"action-link\" href=\"/movement\" data-discover=\"true\">Move money</a></div><form class=\"history-filters\"><div><label for=\"history-account\">Account</label><select id=\"history-account\"><option value=\"\">All accounts</option><option value=\"1\">Everyday checking · •••• 1</option><option value=\"2\">Rainy day reserve · •••• 2</option><option value=\"3\">Travel fund · •••• 3</option></select></div><div><label for=\"history-search\">Description or reference</label><input id=\"history-search\" type=\"search\" maxlength=\"100\" aria-describedby=\"history-search-hint\" value=\"no-match-visual-preflight\" style=\"\"><span id=\"history-search-hint\" class=\"field-hint\">Up to 100 characters; % and _ are literal text.</span></div><div><label for=\"history-type\">Movement type</label><select id=\"history-type\"><option value=\"\">All types</option><option value=\"DEPOSIT\">Deposit</option><option value=\"WITHDRAWAL\">Withdrawal</option><option value=\"TRANSFER_IN\">Transfer in</option><option value=\"TRANSFER_OUT\">Transfer out</option></select></div><div><label for=\"history-from\">From date (UTC)</label><input id=\"history-from\" type=\"date\" value=\"2026-12-10\" style=\"\"></div><div><label for=\"history-to\">To date (UTC)</label><input id=\"history-to\" type=\"date\" aria-invalid=\"true\" value=\"2026-12-01\" style=\"\" aria-describedby=\"history-date-error\"><p class=\"field-error\" id=\"history-date-error\" role=\"alert\">End date must be on or after start date.</p></div><div><label for=\"history-size\">Rows per page</label><select id=\"history-size\"><option value=\"5\">5</option><option value=\"10\">10</option><option value=\"20\">20</option><option value=\"50\">50</option><option value=\"100\">100</option></select></div><div class=\"history-filter-actions\"><button class=\"primary\">Apply filters</button><button type=\"button\" class=\"secondary\">Clear filters</button></div></form><section aria-label=\"History results\"><p role=\"status\">0 movements found</p><div class=\"empty-panel\"><h2>No movements found</h2><p class=\"muted\">Try a wider date range or clear the filters. Successful movements appear here after they are saved.</p></div><nav class=\"history-pagination\" aria-label=\"History pagination\"><button class=\"secondary\" disabled=\"\">Previous page</button><span>Page 1 of 1</span><button class=\"secondary\" disabled=\"\">Next page</button></nav></section></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "mobile",
+    "state": "login",
+    "screenshot": "visual-evidence/mobile-login.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- main:\n  - region \"Modern Digital Banking\":\n    - link \"Modern Digital Banking\":\n      - /url: /login\n    - paragraph: YOUR PERSONAL BANKING PORTAL\n    - heading \"A clearer place to begin.\" [level=1]\n    - paragraph: Your identity. Your access. A secure session that stays in your control.\n  - region \"Sign in to your portal\":\n    - paragraph: WELCOME BACK\n    - heading \"Sign in to your portal\" [level=2]\n    - paragraph: Enter your credentials to start a secure session.\n    - text: Try a demo customer\n    - combobox \"Try a demo customer\":\n      - option \"Choose a customer\" [selected]\n      - option \"Maya Bennett · Customer · maya@example.com\"\n      - option \"Oliver Chen · Customer · oliver@example.com\"\n    - paragraph: Public demo identities only. Never use a real banking password.\n    - text: Email address\n    - textbox \"Email address\"\n    - text: Password\n    - textbox \"Password\"\n    - button \"Sign in\"\n    - paragraph: Sessions expire automatically. Signing out revokes access immediately.\n    - paragraph:\n      - text: New customer?\n      - link \"Create your profile\":\n        - /url: /register",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><main class=\"login-shell\" id=\"main-content\"><section class=\"login-story\" aria-label=\"Modern Digital Banking\"><a class=\"brand brand-light\" href=\"/login\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><div><p class=\"eyebrow\">YOUR PERSONAL BANKING PORTAL</p><h1>A clearer place<br>to begin.</h1><p class=\"story-copy\">Your identity. Your access. A secure session that stays in your control.</p></div><p class=\"story-footnote\">Customer access · Demonstration environment</p></section><section class=\"login-panel\" aria-labelledby=\"login-heading\"><p class=\"eyebrow\">WELCOME BACK</p><h2 id=\"login-heading\">Sign in to your portal</h2><p class=\"muted\">Enter your credentials to start a secure session.</p><form novalidate=\"\" aria-busy=\"false\"><label for=\"demo-customer\">Try a demo customer</label><select id=\"demo-customer\"><option value=\"\" selected=\"\">Choose a customer</option><option value=\"maya@example.com\">Maya Bennett · Customer · maya@example.com</option><option value=\"oliver@example.com\">Oliver Chen · Customer · oliver@example.com</option></select><p class=\"field-hint\">Public demo identities only. Never use a real banking password.</p><div class=\"form-divider\"></div><label for=\"email\">Email address</label><input id=\"email\" type=\"email\" autocomplete=\"username\" required=\"\" aria-required=\"true\" aria-invalid=\"false\" value=\"\" style=\"\"><label for=\"password\">Password</label><input id=\"password\" type=\"password\" autocomplete=\"current-password\" required=\"\" aria-required=\"true\" aria-invalid=\"false\" value=\"\" style=\"\"><button class=\"primary full-width\" type=\"submit\">Sign in</button></form><p class=\"session-note\">Sessions expire automatically. Signing out revokes access immediately.</p><p class=\"session-note\">New customer? <a href=\"/register\" data-discover=\"true\">Create your profile</a></p></section></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "mobile",
+    "state": "dashboard",
+    "screenshot": "visual-evidence/mobile-dashboard.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: YOUR MONEY, IN VIEW\n  - heading \"Your accounts\" [level=1]\n  - paragraph: A clear view of every account you own. All balances in USD.\n  - link \"Open an account\":\n    - /url: \"#create-account\"\n  - region \"Balance overview\":\n    - paragraph: Total balance\n    - paragraph: $18,008.03\n    - text: Across your owned accounts · USD\n    - strong: \"3\"\n    - text: accounts\n  - region \"Account overview\":\n    - heading \"Account overview\" [level=2]\n    - list:\n      - listitem:\n        - link \"Everyday checking Checking · •••• 1 $4,172.33 ACTIVE\":\n          - /url: /accounts/1\n          - strong: Everyday checking\n          - text: Checking · •••• 1\n          - strong: $4,172.33\n          - text: ACTIVE\n        - navigation \"Everyday checking actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=1&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=1&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=1&action=transfer\n      - listitem:\n        - link \"Rainy day reserve Savings · •••• 2 $12,990.20 ACTIVE\":\n          - /url: /accounts/2\n          - strong: Rainy day reserve\n          - text: Savings · •••• 2\n          - strong: $12,990.20\n          - text: ACTIVE\n        - navigation \"Rainy day reserve actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=2&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=2&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=2&action=transfer\n      - listitem:\n        - link \"Travel fund Savings · •••• 3 $845.50 ACTIVE\":\n          - /url: /accounts/3\n          - strong: Travel fund\n          - text: Savings · •••• 3\n          - strong: $845.50\n          - text: ACTIVE\n        - navigation \"Travel fund actions\":\n          - link \"Deposit\":\n            - /url: /movement?accountId=3&action=deposit\n          - link \"Withdraw\":\n            - /url: /movement?accountId=3&action=withdraw\n          - link \"Transfer\":\n            - /url: /movement?accountId=3&action=transfer\n    - region \"Recent activity\":\n      - heading \"Recent activity\" [level=2]\n      - link \"View all history\":\n        - /url: /history\n      - list:\n        - listitem:\n          - link \"Travel fund · •••• 3\":\n            - /url: /history?accountId=3\n          - strong: Summer trip contribution\n          - text: transfer in · 12/9/2026\n          - strong: +$120.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Summer trip contribution\n          - text: transfer out · 12/9/2026\n          - strong: −$120.00\n        - listitem:\n          - link \"Rainy day reserve · •••• 2\":\n            - /url: /history?accountId=2\n          - strong: Rainy day contribution\n          - text: transfer in · 12/9/2026\n          - strong: +$350.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Rainy day contribution\n          - text: transfer out · 12/9/2026\n          - strong: −$350.00\n        - listitem:\n          - link \"Everyday checking · •••• 1\":\n            - /url: /history?accountId=1\n          - strong: Weekly groceries\n          - text: withdrawal · 12/9/2026\n          - strong: −$183.42\n  - region \"Open an account\":\n    - paragraph: MAKE ROOM FOR YOUR PLANS\n    - heading \"Open an account\" [level=2]\n    - paragraph: Choose a name that means something to you. Every new account starts at $0.00.\n    - text: Account name\n    - textbox \"Account name\"\n    - paragraph: 1–30 characters. For example, Everyday checking.\n    - text: Account type\n    - combobox \"Account type\":\n      - option \"Checking\" [selected]\n      - option \"Savings\"\n    - button \"Create account\"",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>Your accounts | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a aria-current=\"page\" class=\"active\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"\" href=\"/history\" data-discover=\"true\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"accounts-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">YOUR MONEY, IN VIEW</p><h1>Your accounts</h1><p class=\"muted\">A clear view of every account you own. All balances in USD.</p></div><a class=\"action-link\" href=\"#create-account\">Open an account</a></div><section class=\"balance-summary\" aria-label=\"Balance overview\"><div><p>Total balance</p><p class=\"total-amount\">$18,008.03</p><span>Across your owned accounts · USD</span></div><div class=\"account-count\"><strong>3</strong><span>accounts</span></div></section><div class=\"accounts-columns\"><section aria-labelledby=\"account-list-title\"><h2 id=\"account-list-title\">Account overview</h2><ul class=\"account-list\"><li><a class=\"account-row\" href=\"/accounts/1\" data-discover=\"true\"><div><strong>Everyday checking</strong><span class=\"muted\">Checking · •••• 1</span></div><div class=\"account-row-balance\"><strong>$4,172.33</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Everyday checking actions\"><a href=\"/movement?accountId=1&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=1&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=1&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li><li><a class=\"account-row\" href=\"/accounts/2\" data-discover=\"true\"><div><strong>Rainy day reserve</strong><span class=\"muted\">Savings · •••• 2</span></div><div class=\"account-row-balance\"><strong>$12,990.20</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Rainy day reserve actions\"><a href=\"/movement?accountId=2&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=2&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=2&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li><li><a class=\"account-row\" href=\"/accounts/3\" data-discover=\"true\"><div><strong>Travel fund</strong><span class=\"muted\">Savings · •••• 3</span></div><div class=\"account-row-balance\"><strong>$845.50</strong><span class=\"status-chip\">ACTIVE</span></div></a><nav class=\"account-movement-links\" aria-label=\"Travel fund actions\"><a href=\"/movement?accountId=3&amp;action=deposit\" data-discover=\"true\">Deposit</a><a href=\"/movement?accountId=3&amp;action=withdraw\" data-discover=\"true\">Withdraw</a><a href=\"/movement?accountId=3&amp;action=transfer\" data-discover=\"true\">Transfer</a></nav></li></ul><section class=\"activity-panel\" aria-labelledby=\"activity-title\"><h2 id=\"activity-title\">Recent activity</h2><a href=\"/history\" data-discover=\"true\">View all history</a><ul class=\"recent-activity-list\"><li><div><a href=\"/history?accountId=3\" data-discover=\"true\">Travel fund · •••• 3</a><strong>Summer trip contribution</strong><span class=\"muted\">transfer in · 12/9/2026</span></div><strong class=\"ledger-money\">+$120.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Summer trip contribution</strong><span class=\"muted\">transfer out · 12/9/2026</span></div><strong class=\"ledger-money\">−$120.00</strong></li><li><div><a href=\"/history?accountId=2\" data-discover=\"true\">Rainy day reserve · •••• 2</a><strong>Rainy day contribution</strong><span class=\"muted\">transfer in · 12/9/2026</span></div><strong class=\"ledger-money\">+$350.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Rainy day contribution</strong><span class=\"muted\">transfer out · 12/9/2026</span></div><strong class=\"ledger-money\">−$350.00</strong></li><li><div><a href=\"/history?accountId=1\" data-discover=\"true\">Everyday checking · •••• 1</a><strong>Weekly groceries</strong><span class=\"muted\">withdrawal · 12/9/2026</span></div><strong class=\"ledger-money\">−$183.42</strong></li></ul></section></section><section class=\"create-account-panel\" id=\"create-account\" aria-labelledby=\"create-title\"><p class=\"eyebrow\">MAKE ROOM FOR YOUR PLANS</p><h2 id=\"create-title\">Open an account</h2><p class=\"muted\">Choose a name that means something to you. Every new account starts at $0.00.</p><form novalidate=\"\"><label for=\"account-name\">Account name</label><input id=\"account-name\" maxlength=\"30\" aria-required=\"true\" aria-invalid=\"false\" aria-describedby=\"account-name-hint\" value=\"\" style=\"\"><p class=\"field-hint\" id=\"account-name-hint\">1–30 characters. For example, Everyday checking.</p><label for=\"account-type\">Account type</label><select id=\"account-type\" aria-required=\"true\" aria-invalid=\"false\"><option value=\"CHECKING\">Checking</option><option value=\"SAVINGS\">Savings</option></select><button class=\"primary full-width\">Create account</button></form></section></div></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "mobile",
+    "state": "empty",
+    "screenshot": "visual-evidence/mobile-empty.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: EVERY MOVEMENT, IN VIEW\n  - heading \"History\" [level=1]\n  - paragraph: Search your account activity. Dates include the whole day in UTC. All amounts in USD.\n  - link \"Move money\":\n    - /url: /movement\n  - text: Account\n  - combobox \"Account\":\n    - option \"All accounts\" [selected]\n    - option \"Everyday checking · •••• 1\"\n    - option \"Rainy day reserve · •••• 2\"\n    - option \"Travel fund · •••• 3\"\n  - text: Description or reference\n  - searchbox \"Description or reference\": no-match-visual-preflight\n  - text: Up to 100 characters; % and _ are literal text. Movement type\n  - combobox \"Movement type\":\n    - option \"All types\" [selected]\n    - option \"Deposit\"\n    - option \"Withdrawal\"\n    - option \"Transfer in\"\n    - option \"Transfer out\"\n  - text: From date (UTC)\n  - textbox \"From date (UTC)\"\n  - text: To date (UTC)\n  - textbox \"To date (UTC)\"\n  - text: Rows per page\n  - combobox \"Rows per page\":\n    - option \"5\"\n    - option \"10\"\n    - option \"20\" [selected]\n    - option \"50\"\n    - option \"100\"\n  - button \"Apply filters\"\n  - button \"Clear filters\"\n  - region \"History results\":\n    - status: 0 movements found\n    - heading \"No movements found\" [level=2]\n    - paragraph: Try a wider date range or clear the filters. Successful movements appear here after they are saved.\n    - navigation \"History pagination\":\n      - button \"Previous page\" [disabled]\n      - text: Page 1 of 1\n      - button \"Next page\" [disabled]",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>History | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a class=\"\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"active\" href=\"/history\" data-discover=\"true\" aria-current=\"page\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"history-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">EVERY MOVEMENT, IN VIEW</p><h1>History</h1><p class=\"muted\">Search your account activity. Dates include the whole day in UTC. All amounts in USD.</p></div><a class=\"action-link\" href=\"/movement\" data-discover=\"true\">Move money</a></div><form class=\"history-filters\"><div><label for=\"history-account\">Account</label><select id=\"history-account\"><option value=\"\">All accounts</option><option value=\"1\">Everyday checking · •••• 1</option><option value=\"2\">Rainy day reserve · •••• 2</option><option value=\"3\">Travel fund · •••• 3</option></select></div><div><label for=\"history-search\">Description or reference</label><input id=\"history-search\" type=\"search\" maxlength=\"100\" aria-describedby=\"history-search-hint\" value=\"no-match-visual-preflight\" style=\"\"><span id=\"history-search-hint\" class=\"field-hint\">Up to 100 characters; % and _ are literal text.</span></div><div><label for=\"history-type\">Movement type</label><select id=\"history-type\"><option value=\"\">All types</option><option value=\"DEPOSIT\">Deposit</option><option value=\"WITHDRAWAL\">Withdrawal</option><option value=\"TRANSFER_IN\">Transfer in</option><option value=\"TRANSFER_OUT\">Transfer out</option></select></div><div><label for=\"history-from\">From date (UTC)</label><input id=\"history-from\" type=\"date\" value=\"\" style=\"\"></div><div><label for=\"history-to\">To date (UTC)</label><input id=\"history-to\" type=\"date\" aria-invalid=\"false\" value=\"\" style=\"\"></div><div><label for=\"history-size\">Rows per page</label><select id=\"history-size\"><option value=\"5\">5</option><option value=\"10\">10</option><option value=\"20\">20</option><option value=\"50\">50</option><option value=\"100\">100</option></select></div><div class=\"history-filter-actions\"><button class=\"primary\">Apply filters</button><button type=\"button\" class=\"secondary\">Clear filters</button></div></form><section aria-label=\"History results\"><p role=\"status\">0 movements found</p><div class=\"empty-panel\"><h2>No movements found</h2><p class=\"muted\">Try a wider date range or clear the filters. Successful movements appear here after they are saved.</p></div><nav class=\"history-pagination\" aria-label=\"History pagination\"><button class=\"secondary\" disabled=\"\">Previous page</button><span>Page 1 of 1</span><button class=\"secondary\" disabled=\"\">Next page</button></nav></section></div></main></div>\n  \n\n</body></html>"
+  },
+  {
+    "name": "mobile",
+    "state": "error",
+    "screenshot": "visual-evidence/mobile-error.png",
+    "layout": {
+      "font": "\"DM Sans\", sans-serif",
+      "fonts": [
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "unloaded"
+        },
+        {
+          "family": "Manrope",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "unloaded"
+        },
+        {
+          "family": "DM Sans",
+          "status": "loaded"
+        }
+      ],
+      "overflow": false
+    },
+    "accessibility": "- link \"Skip to content\":\n  - /url: \"#main-content\"\n- banner:\n  - link \"Modern Digital Banking\":\n    - /url: /\n  - navigation \"Customer navigation\":\n    - link \"Accounts\":\n      - /url: /\n    - link \"Move money\":\n      - /url: /movement\n    - link \"History\":\n      - /url: /history\n    - button \"Sign out\"\n- main:\n  - region \"Authenticated customer\":\n    - heading \"Welcome, Maya Bennett\" [level=2]\n    - paragraph: maya@example.com\n  - paragraph: EVERY MOVEMENT, IN VIEW\n  - heading \"History\" [level=1]\n  - paragraph: Search your account activity. Dates include the whole day in UTC. All amounts in USD.\n  - link \"Move money\":\n    - /url: /movement\n  - text: Account\n  - combobox \"Account\":\n    - option \"All accounts\" [selected]\n    - option \"Everyday checking · •••• 1\"\n    - option \"Rainy day reserve · •••• 2\"\n    - option \"Travel fund · •••• 3\"\n  - text: Description or reference\n  - searchbox \"Description or reference\": no-match-visual-preflight\n  - text: Up to 100 characters; % and _ are literal text. Movement type\n  - combobox \"Movement type\":\n    - option \"All types\" [selected]\n    - option \"Deposit\"\n    - option \"Withdrawal\"\n    - option \"Transfer in\"\n    - option \"Transfer out\"\n  - text: From date (UTC)\n  - textbox \"From date (UTC)\": 2026-12-10\n  - text: To date (UTC)\n  - textbox \"To date (UTC)\" [invalid]: 2026-12-01\n  - alert: End date must be on or after start date.\n  - text: Rows per page\n  - combobox \"Rows per page\":\n    - option \"5\"\n    - option \"10\"\n    - option \"20\" [selected]\n    - option \"50\"\n    - option \"100\"\n  - button \"Apply filters\"\n  - button \"Clear filters\"\n  - region \"History results\":\n    - status: 0 movements found\n    - heading \"No movements found\" [level=2]\n    - paragraph: Try a wider date range or clear the filters. Successful movements appear here after they are saved.\n    - navigation \"History pagination\":\n      - button \"Previous page\" [disabled]\n      - text: Page 1 of 1\n      - button \"Next page\" [disabled]",
+    "html": "<!DOCTYPE html><html lang=\"en\"><head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <meta name=\"theme-color\" content=\"#123d36\">\n    <meta name=\"description\" content=\"Modern Digital Banking customer portal. Sign in to your secure session.\">\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon.svg\">\n    <title>History | Modern Digital Banking</title>\n    <script type=\"module\" crossorigin=\"\" src=\"/assets/index-D7x2LZwd.js\"></script>\n    <link rel=\"stylesheet\" crossorigin=\"\" href=\"/assets/index-CXM9SKgM.css\">\n  </head>\n  <body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to content</a><header class=\"portal-header\"><a class=\"brand\" href=\"/\" data-discover=\"true\"><span class=\"brand-mark\" aria-hidden=\"true\">M</span><span>Modern Digital Banking</span></a><nav aria-label=\"Customer navigation\"><a class=\"\" href=\"/\" data-discover=\"true\">Accounts</a><a class=\"\" href=\"/movement\" data-discover=\"true\">Move money</a><a class=\"active\" href=\"/history\" data-discover=\"true\" aria-current=\"page\">History</a><button class=\"secondary\">Sign out</button></nav></header><main class=\"portal-main\" id=\"main-content\"><section class=\"customer-welcome\" aria-label=\"Authenticated customer\"><div class=\"identity-row\"><span class=\"avatar\" aria-hidden=\"true\">MB</span><div><h2>Welcome, Maya Bennett</h2><p class=\"muted\">maya@example.com</p></div></div></section><div class=\"history-page\"><div class=\"page-heading\"><div><p class=\"eyebrow\">EVERY MOVEMENT, IN VIEW</p><h1>History</h1><p class=\"muted\">Search your account activity. Dates include the whole day in UTC. All amounts in USD.</p></div><a class=\"action-link\" href=\"/movement\" data-discover=\"true\">Move money</a></div><form class=\"history-filters\"><div><label for=\"history-account\">Account</label><select id=\"history-account\"><option value=\"\">All accounts</option><option value=\"1\">Everyday checking · •••• 1</option><option value=\"2\">Rainy day reserve · •••• 2</option><option value=\"3\">Travel fund · •••• 3</option></select></div><div><label for=\"history-search\">Description or reference</label><input id=\"history-search\" type=\"search\" maxlength=\"100\" aria-describedby=\"history-search-hint\" value=\"no-match-visual-preflight\" style=\"\"><span id=\"history-search-hint\" class=\"field-hint\">Up to 100 characters; % and _ are literal text.</span></div><div><label for=\"history-type\">Movement type</label><select id=\"history-type\"><option value=\"\">All types</option><option value=\"DEPOSIT\">Deposit</option><option value=\"WITHDRAWAL\">Withdrawal</option><option value=\"TRANSFER_IN\">Transfer in</option><option value=\"TRANSFER_OUT\">Transfer out</option></select></div><div><label for=\"history-from\">From date (UTC)</label><input id=\"history-from\" type=\"date\" value=\"2026-12-10\" style=\"\"></div><div><label for=\"history-to\">To date (UTC)</label><input id=\"history-to\" type=\"date\" aria-invalid=\"true\" value=\"2026-12-01\" style=\"\" aria-describedby=\"history-date-error\"><p class=\"field-error\" id=\"history-date-error\" role=\"alert\">End date must be on or after start date.</p></div><div><label for=\"history-size\">Rows per page</label><select id=\"history-size\"><option value=\"5\">5</option><option value=\"10\">10</option><option value=\"20\">20</option><option value=\"50\">50</option><option value=\"100\">100</option></select></div><div class=\"history-filter-actions\"><button class=\"primary\">Apply filters</button><button type=\"button\" class=\"secondary\">Clear filters</button></div></form><section aria-label=\"History results\"><p role=\"status\">0 movements found</p><div class=\"empty-panel\"><h2>No movements found</h2><p class=\"muted\">Try a wider date range or clear the filters. Successful movements appear here after they are saved.</p></div><nav class=\"history-pagination\" aria-label=\"History pagination\"><button class=\"secondary\" disabled=\"\">Previous page</button><span>Page 1 of 1</span><button class=\"secondary\" disabled=\"\">Next page</button></nav></section></div></main></div>\n  \n\n</body></html>"
+  }
+]
